@@ -1,188 +1,6 @@
 {
-  "ts": "2026-12-23T23:24:46.035677+00:00",
+  "ts": "2026-12-24T11:14:55.521560+00:00",
   "events": [
-    {
-      "nid": 941694,
-      "sport_name": "Schwimmen",
-      "title": "Allround M/F",
-      "facility_name": "Bad City",
-      "location": "Bad City",
-      "places_free": 14,
-      "places_max": 14,
-      "places_taken": 0,
-      "from_date": "2026-12-24T05:00:00Z",
-      "to_date": "2026-12-24T06:15:00Z",
-      "niveau_name": "Mittlere + Fortgeschrittene",
-      "cancelled": false
-    },
-    {
-      "nid": 941695,
-      "sport_name": "Schwimmen",
-      "title": "Crawl M/F",
-      "facility_name": "Bad City",
-      "location": "Bad City",
-      "places_free": 3,
-      "places_max": 14,
-      "places_taken": 11,
-      "from_date": "2026-12-24T06:15:00Z",
-      "to_date": "2026-12-24T07:30:00Z",
-      "niveau_name": "Mittlere + Fortgeschrittene",
-      "cancelled": false
-    },
-    {
-      "nid": 1017992,
-      "sport_name": "Pilates",
-      "title": "ASVZ-Weihnachtsspecial | Les Mills Shapes",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 20,
-      "places_max": 25,
-      "places_taken": 5,
-      "from_date": "2026-12-24T08:00:00Z",
-      "to_date": "2026-12-24T08:55:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017731,
-      "sport_name": "TRX Suspension Training",
-      "title": "ASVZ-Weihnachtsspecial | Training",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 7,
-      "places_max": 24,
-      "places_taken": 17,
-      "from_date": "2026-12-24T08:15:00Z",
-      "to_date": "2026-12-24T09:15:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017732,
-      "sport_name": "Kondi",
-      "title": "ASVZ-Weihnachtsspecial | Super Kondi Core",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 6,
-      "places_max": 30,
-      "places_taken": 24,
-      "from_date": "2026-12-24T08:20:00Z",
-      "to_date": "2026-12-24T09:15:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017777,
-      "sport_name": "Zumba",
-      "title": "ASVZ-Weihnachtsspecial | Training",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 22,
-      "places_max": 25,
-      "places_taken": 3,
-      "from_date": "2026-12-24T09:00:00Z",
-      "to_date": "2026-12-24T09:55:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017856,
-      "sport_name": "Muscle Pump",
-      "title": "ASVZ-Weihnachtsspecial | Training",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 0,
-      "places_max": 30,
-      "places_taken": 30,
-      "from_date": "2026-12-24T09:25:00Z",
-      "to_date": "2026-12-24T10:25:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1018533,
-      "sport_name": "Ju-Jitsu / Selbstverteidigung",
-      "title": "ASVZ-Weihnachtsspecial | Selbstverteidigungs-Training",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 7,
-      "places_max": 20,
-      "places_taken": 13,
-      "from_date": "2026-12-24T09:30:00Z",
-      "to_date": "2026-12-24T11:30:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1018359,
-      "sport_name": "Ballett",
-      "title": "ASVZ-Weihnachtsspecial | Training",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 27,
-      "places_max": 30,
-      "places_taken": 3,
-      "from_date": "2026-12-24T09:30:00Z",
-      "to_date": "2026-12-24T10:30:00Z",
-      "niveau_name": "Einsteiger 1 + 2",
-      "cancelled": false
-    },
-    {
-      "nid": 914456,
-      "sport_name": "Squash",
-      "title": "Freies Spiel",
-      "facility_name": "Winterthur Squashanlage Gertrud",
-      "location": "Winterthur Squashanlage Gertrud",
-      "places_free": 3,
-      "places_max": 3,
-      "places_taken": 0,
-      "from_date": "2026-12-24T10:00:00Z",
-      "to_date": "2026-12-24T11:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017991,
-      "sport_name": "Pilates",
-      "title": "ASVZ-Weihnachtsspecial | Pilates",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 22,
-      "places_max": 25,
-      "places_taken": 3,
-      "from_date": "2026-12-24T10:00:00Z",
-      "to_date": "2026-12-24T10:55:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1017643,
-      "sport_name": "M.A.X.",
-      "title": "ASVZ-Weihnachtsspecial | Training ",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 26,
-      "places_max": 30,
-      "places_taken": 4,
-      "from_date": "2026-12-24T10:35:00Z",
-      "to_date": "2026-12-24T11:35:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
-      "nid": 1018595,
-      "sport_name": "Cycling Class",
-      "title": "ASVZ-Weihnachtsspecial | Training 90min",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 0,
-      "places_max": 24,
-      "places_taken": 24,
-      "from_date": "2026-12-24T10:45:00Z",
-      "to_date": "2026-12-24T12:15:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
     {
       "nid": 914622,
       "sport_name": "Squash",
@@ -203,9 +21,9 @@
       "title": "ASVZ-Weihnachtsspecial | Yoga & Meditation",
       "facility_name": "Sport Center Winterthur",
       "location": "Sport Center Winterthur",
-      "places_free": 24,
+      "places_free": 16,
       "places_max": 25,
-      "places_taken": 1,
+      "places_taken": 9,
       "from_date": "2026-12-24T11:00:00Z",
       "to_date": "2026-12-24T12:15:00Z",
       "niveau_name": "Alle",
@@ -217,9 +35,9 @@
       "title": "ASVZ-Weihnachtsspecial | Training",
       "facility_name": "Sport Center Winterthur",
       "location": "Sport Center Winterthur",
-      "places_free": 30,
+      "places_free": 12,
       "places_max": 30,
-      "places_taken": 0,
+      "places_taken": 18,
       "from_date": "2026-12-24T11:45:00Z",
       "to_date": "2026-12-24T12:45:00Z",
       "niveau_name": "Alle",
@@ -721,9 +539,9 @@
       "title": "ASVZ-Weihnachtsspecial | Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 10,
+      "places_free": 11,
       "places_max": 20,
-      "places_taken": 10,
+      "places_taken": 9,
       "from_date": "2026-12-27T09:30:00Z",
       "to_date": "2026-12-27T11:00:00Z",
       "niveau_name": "Alle",
@@ -875,9 +693,9 @@
       "title": "ASVZ-Weihnachtsspecial | Wrestling for BJJ",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 7,
+      "places_free": 5,
       "places_max": 20,
-      "places_taken": 13,
+      "places_taken": 15,
       "from_date": "2026-12-27T11:00:00Z",
       "to_date": "2026-12-27T12:30:00Z",
       "niveau_name": "Alle",
@@ -1225,8 +1043,8 @@
       "title": "ASVZ-Weihnachtsspecial | Spiel Indoor alle",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 18,
-      "places_max": 18,
+      "places_free": 48,
+      "places_max": 48,
       "places_taken": 0,
       "from_date": "2026-12-28T09:00:00Z",
       "to_date": "2026-12-28T11:00:00Z",
@@ -1407,9 +1225,9 @@
       "title": "ASVZ-Weihnachtsspecial | Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 8,
+      "places_free": 7,
       "places_max": 20,
-      "places_taken": 12,
+      "places_taken": 13,
       "from_date": "2026-12-28T11:00:00Z",
       "to_date": "2026-12-28T12:30:00Z",
       "niveau_name": "Alle",
@@ -1533,9 +1351,9 @@
       "title": "ASVZ-Weihnachtsspecial | Taiso / Akrobatik- & Partnerübungen für Kampfsportler",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 9,
+      "places_free": 8,
       "places_max": 20,
-      "places_taken": 11,
+      "places_taken": 12,
       "from_date": "2026-12-28T14:00:00Z",
       "to_date": "2026-12-28T15:00:00Z",
       "niveau_name": "Fortgeschrittene",
@@ -1897,9 +1715,9 @@
       "title": "ASVZ-Weihnachtsspecial | Selbstverteidigungs-Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 13,
+      "places_free": 12,
       "places_max": 20,
-      "places_taken": 7,
+      "places_taken": 8,
       "from_date": "2026-12-29T10:00:00Z",
       "to_date": "2026-12-29T12:00:00Z",
       "niveau_name": "Alle",
@@ -1995,9 +1813,9 @@
       "title": "ASVZ-Weihnachtsspecial |  Futsalturnier Frauen",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 13,
+      "places_free": 12,
       "places_max": 28,
-      "places_taken": 15,
+      "places_taken": 16,
       "from_date": "2026-12-29T11:00:00Z",
       "to_date": "2026-12-29T13:00:00Z",
       "niveau_name": "Alle",
@@ -2065,9 +1883,9 @@
       "title": "ASVZ-Weihnachtsspecial | Neuroathletik und neurokognitives Training für Kampfsportler",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 10,
+      "places_free": 8,
       "places_max": 20,
-      "places_taken": 10,
+      "places_taken": 12,
       "from_date": "2026-12-29T12:15:00Z",
       "to_date": "2026-12-29T13:15:00Z",
       "niveau_name": "Alle",
@@ -2121,9 +1939,9 @@
       "title": "ASVZ-Weihnachtsspecial | Turnier Indoor F",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 10,
-      "places_taken": 9,
+      "places_taken": 10,
       "from_date": "2026-12-29T13:00:00Z",
       "to_date": "2026-12-29T16:00:00Z",
       "niveau_name": "Fortgeschrittene",
@@ -2443,9 +2261,9 @@
       "title": "ASVZ-Weihnachtsspecial | Selbstverteidigungs-Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 11,
+      "places_free": 10,
       "places_max": 20,
-      "places_taken": 9,
+      "places_taken": 10,
       "from_date": "2026-12-30T09:00:00Z",
       "to_date": "2026-12-30T11:00:00Z",
       "niveau_name": "Alle",
@@ -2709,9 +2527,9 @@
       "title": "ASVZ-Weihnachtsspecial | Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 12,
+      "places_free": 11,
       "places_max": 20,
-      "places_taken": 8,
+      "places_taken": 9,
       "from_date": "2026-12-30T13:40:00Z",
       "to_date": "2026-12-30T15:10:00Z",
       "niveau_name": "Alle",
@@ -2863,9 +2681,9 @@
       "title": "ASVZ-Weihnachtsspecial | Training",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 15,
+      "places_free": 14,
       "places_max": 20,
-      "places_taken": 5,
+      "places_taken": 6,
       "from_date": "2026-12-30T15:15:00Z",
       "to_date": "2026-12-30T16:45:00Z",
       "niveau_name": "Alle",
@@ -3185,9 +3003,9 @@
       "title": "ASVZ-Weihnachtsspecial | Wrestling for BJJ",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 15,
+      "places_free": 13,
       "places_max": 20,
-      "places_taken": 5,
+      "places_taken": 7,
       "from_date": "2026-12-31T11:00:00Z",
       "to_date": "2026-12-31T12:30:00Z",
       "niveau_name": "Alle",
@@ -3395,9 +3213,9 @@
       "title": "Wandern im Winter | Das ASVZ-Wanderjahr 2027 Einwandern mit flexibler Routenplanung",
       "facility_name": null,
       "location": "Studenland/Zürcher Unterland",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 17,
-      "places_taken": 16,
+      "places_taken": 17,
       "from_date": "2027-01-03T09:30:00Z",
       "to_date": "2027-01-03T15:00:00Z",
       "niveau_name": "Gemäss Ausschreibung",
@@ -5761,9 +5579,9 @@
       "title": "Einzelberatung",
       "facility_name": "Sport Center Fluntern",
       "location": "Sport Center Fluntern",
-      "places_free": 0,
+      "places_free": 1,
       "places_max": 1,
-      "places_taken": 1,
+      "places_taken": 0,
       "from_date": "2027-01-04T17:45:00Z",
       "to_date": "2027-01-04T18:45:00Z",
       "niveau_name": "Alle",
@@ -7632,20 +7450,6 @@
       "cancelled": false
     },
     {
-      "nid": 1015841,
-      "sport_name": "Seniorenuni Sport",
-      "title": "Yoga 60plus",
-      "facility_name": "Sport Center Irchel",
-      "location": "Sport Center Irchel",
-      "places_free": 55,
-      "places_max": 55,
-      "places_taken": 0,
-      "from_date": "2027-01-05T15:10:00Z",
-      "to_date": "2027-01-05T16:05:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 924112,
       "sport_name": "Boxen",
       "title": "Training",
@@ -7656,6 +7460,20 @@
       "places_taken": 0,
       "from_date": "2027-01-05T15:10:00Z",
       "to_date": "2027-01-05T16:40:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1015841,
+      "sport_name": "Seniorenuni Sport",
+      "title": "Yoga 60plus",
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 55,
+      "places_max": 55,
+      "places_taken": 0,
+      "from_date": "2027-01-05T15:10:00Z",
+      "to_date": "2027-01-05T16:05:00Z",
       "niveau_name": "Alle",
       "cancelled": false
     },
@@ -20195,9 +20013,9 @@
       "title": "Programm-Einführung",
       "facility_name": "Sport Center Polyterrasse",
       "location": "Sport Center Polyterrasse",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 2,
-      "places_taken": 1,
+      "places_taken": 2,
       "from_date": "2027-01-11T16:30:00Z",
       "to_date": "2027-01-11T17:30:00Z",
       "niveau_name": "Einsteiger",
@@ -20750,25 +20568,25 @@
       "cancelled": false
     },
     {
-      "nid": 992708,
+      "nid": 983860,
       "sport_name": "Fitnessberatung",
       "title": "Einzelberatung",
-      "facility_name": "Sport Center Polyterrasse",
-      "location": "Sport Center Polyterrasse",
-      "places_free": 1,
+      "facility_name": "Sport Center Fluntern",
+      "location": "Sport Center Fluntern",
+      "places_free": 0,
       "places_max": 1,
-      "places_taken": 0,
+      "places_taken": 1,
       "from_date": "2027-01-11T17:45:00Z",
       "to_date": "2027-01-11T18:45:00Z",
       "niveau_name": "Alle",
       "cancelled": false
     },
     {
-      "nid": 983860,
+      "nid": 992708,
       "sport_name": "Fitnessberatung",
       "title": "Einzelberatung",
-      "facility_name": "Sport Center Fluntern",
-      "location": "Sport Center Fluntern",
+      "facility_name": "Sport Center Polyterrasse",
+      "location": "Sport Center Polyterrasse",
       "places_free": 0,
       "places_max": 1,
       "places_taken": 1,
@@ -22155,9 +21973,9 @@
       "title": "W1+2 | Training",
       "facility_name": "Sportcenter Schumacher",
       "location": "Sportcenter Schumacher",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 4,
-      "places_taken": 3,
+      "places_taken": 4,
       "from_date": "2027-01-12T11:00:00Z",
       "to_date": "2027-01-12T12:00:00Z",
       "niveau_name": "Wettkämpfer 1 + 2",
@@ -24199,9 +24017,9 @@
       "title": "Weightlifting-Kurs Nr. 91",
       "facility_name": "Sport Center Fluntern",
       "location": "Sport Center Fluntern",
-      "places_free": 10,
+      "places_free": 9,
       "places_max": 12,
-      "places_taken": 2,
+      "places_taken": 3,
       "from_date": "2027-01-12T19:00:00Z",
       "to_date": "2027-02-04T20:00:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
@@ -24600,20 +24418,6 @@
       "cancelled": false
     },
     {
-      "nid": 996279,
-      "sport_name": "Fitnessberatung",
-      "title": "Einzelberatung",
-      "facility_name": "Sport Center Polyterrasse",
-      "location": "Sport Center Polyterrasse",
-      "places_free": 1,
-      "places_max": 1,
-      "places_taken": 0,
-      "from_date": "2027-01-13T09:00:00Z",
-      "to_date": "2027-01-13T10:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1015664,
       "sport_name": "Yoga",
       "title": "Training",
@@ -24624,6 +24428,20 @@
       "places_taken": 0,
       "from_date": "2027-01-13T09:00:00Z",
       "to_date": "2027-01-13T09:55:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 996279,
+      "sport_name": "Fitnessberatung",
+      "title": "Einzelberatung",
+      "facility_name": "Sport Center Polyterrasse",
+      "location": "Sport Center Polyterrasse",
+      "places_free": 0,
+      "places_max": 1,
+      "places_taken": 1,
+      "from_date": "2027-01-13T09:00:00Z",
+      "to_date": "2027-01-13T10:00:00Z",
       "niveau_name": "Alle",
       "cancelled": false
     },
@@ -26700,20 +26518,6 @@
       "cancelled": false
     },
     {
-      "nid": 993206,
-      "sport_name": "Tennis",
-      "title": "E Einführungskurs | Mi, 1930-2055 | 4er",
-      "facility_name": "Sport Center Fluntern",
-      "location": "Sport Center Fluntern",
-      "places_free": 2,
-      "places_max": 4,
-      "places_taken": 2,
-      "from_date": "2027-01-13T18:30:00Z",
-      "to_date": "2027-02-03T19:55:00Z",
-      "niveau_name": "Einsteiger",
-      "cancelled": false
-    },
-    {
       "nid": 906771,
       "sport_name": "CrossFit",
       "title": "Training",
@@ -26739,6 +26543,20 @@
       "from_date": "2027-01-13T18:30:00Z",
       "to_date": "2027-01-13T20:15:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 993206,
+      "sport_name": "Tennis",
+      "title": "E Einführungskurs | Mi, 1930-2055 | 4er",
+      "facility_name": "Sport Center Fluntern",
+      "location": "Sport Center Fluntern",
+      "places_free": 3,
+      "places_max": 4,
+      "places_taken": 1,
+      "from_date": "2027-01-13T18:30:00Z",
+      "to_date": "2027-02-03T19:55:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -30149,9 +29967,9 @@
       "title": "Programm-Einführung",
       "facility_name": "Sport Center Polyterrasse",
       "location": "Sport Center Polyterrasse",
-      "places_free": 2,
+      "places_free": 1,
       "places_max": 2,
-      "places_taken": 0,
+      "places_taken": 1,
       "from_date": "2027-01-15T08:30:00Z",
       "to_date": "2027-01-15T09:30:00Z",
       "niveau_name": "Einsteiger",
@@ -37947,9 +37765,9 @@
       "title": "TL-Treff ",
       "facility_name": "Sport Center Polyterrasse",
       "location": "Sport Center Polyterrasse",
-      "places_free": 28,
+      "places_free": 27,
       "places_max": 50,
-      "places_taken": 22,
+      "places_taken": 23,
       "from_date": "2027-01-19T16:00:00Z",
       "to_date": "2027-01-19T19:00:00Z",
       "niveau_name": "Alle",
@@ -38642,25 +38460,25 @@
       "cancelled": false
     },
     {
-      "nid": 995988,
+      "nid": 992635,
       "sport_name": "Fitnessberatung",
       "title": "Einzelberatung",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 1,
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 0,
       "places_max": 1,
-      "places_taken": 0,
+      "places_taken": 1,
       "from_date": "2027-01-19T17:45:00Z",
       "to_date": "2027-01-19T18:45:00Z",
       "niveau_name": "Alle",
       "cancelled": false
     },
     {
-      "nid": 992635,
+      "nid": 995988,
       "sport_name": "Fitnessberatung",
       "title": "Einzelberatung",
-      "facility_name": "Sport Center Irchel",
-      "location": "Sport Center Irchel",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
       "places_free": 0,
       "places_max": 1,
       "places_taken": 1,
@@ -40369,9 +40187,9 @@
       "title": "Med. Trainingsberatung",
       "facility_name": "Sport Center Polyterrasse",
       "location": "Sport Center Polyterrasse",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 1,
-      "places_taken": 0,
+      "places_taken": 1,
       "from_date": "2027-01-20T12:30:00Z",
       "to_date": "2027-01-20T13:30:00Z",
       "niveau_name": "Gemäss Ausschreibung",
@@ -43976,20 +43794,6 @@
       "cancelled": false
     },
     {
-      "nid": 992326,
-      "sport_name": "Fitnessberatung",
-      "title": "Einzelberatung",
-      "facility_name": "Sport Center Winterthur",
-      "location": "Sport Center Winterthur",
-      "places_free": 1,
-      "places_max": 1,
-      "places_taken": 0,
-      "from_date": "2027-01-21T17:15:00Z",
-      "to_date": "2027-01-21T18:15:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 986185,
       "sport_name": "Basketball",
       "title": "Training Tactics",
@@ -44001,6 +43805,20 @@
       "from_date": "2027-01-21T17:15:00Z",
       "to_date": "2027-01-21T19:00:00Z",
       "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 992326,
+      "sport_name": "Fitnessberatung",
+      "title": "Einzelberatung",
+      "facility_name": "Sport Center Winterthur",
+      "location": "Sport Center Winterthur",
+      "places_free": 0,
+      "places_max": 1,
+      "places_taken": 1,
+      "from_date": "2027-01-21T17:15:00Z",
+      "to_date": "2027-01-21T18:15:00Z",
+      "niveau_name": "Alle",
       "cancelled": false
     },
     {
@@ -45283,9 +45101,9 @@
       "title": "Med. Trainingsberatung",
       "facility_name": "Sport Center Hönggerberg",
       "location": "Sport Center Hönggerberg",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 1,
-      "places_taken": 0,
+      "places_taken": 1,
       "from_date": "2027-01-22T10:00:00Z",
       "to_date": "2027-01-22T11:00:00Z",
       "niveau_name": "Gemäss Ausschreibung",
@@ -62078,20 +61896,6 @@
       "cancelled": false
     },
     {
-      "nid": 1003089,
-      "sport_name": "Eishockey",
-      "title": "Züri Pondhockey",
-      "facility_name": "Dolder Eisbahn",
-      "location": "Dolder Eisbahn",
-      "places_free": 12,
-      "places_max": 36,
-      "places_taken": 24,
-      "from_date": "2027-01-30T09:00:00Z",
-      "to_date": "2027-01-30T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1015577,
       "sport_name": "Wandern",
       "title": "Wandern im Winter | In verschiedenen Schlaufen zu einer der schönsten Altstädte der Schweiz",
@@ -62103,6 +61907,20 @@
       "from_date": "2027-01-30T09:00:00Z",
       "to_date": "2027-01-30T17:30:00Z",
       "niveau_name": "Gemäss Ausschreibung",
+      "cancelled": false
+    },
+    {
+      "nid": 1003089,
+      "sport_name": "Eishockey",
+      "title": "Züri Pondhockey",
+      "facility_name": "Dolder Eisbahn",
+      "location": "Dolder Eisbahn",
+      "places_free": 11,
+      "places_max": 36,
+      "places_taken": 25,
+      "from_date": "2027-01-30T09:00:00Z",
+      "to_date": "2027-01-30T20:00:00Z",
+      "niveau_name": "Alle",
       "cancelled": false
     },
     {
@@ -63623,9 +63441,9 @@
       "title": "Ausbildungsklassiker Partnun",
       "facility_name": null,
       "location": "Graubünden/Prättigau/St.Antönien Partnun",
-      "places_free": 1,
+      "places_free": 0,
       "places_max": 8,
-      "places_taken": 7,
+      "places_taken": 8,
       "from_date": "2027-02-01T08:45:00Z",
       "to_date": "2027-02-05T13:00:00Z",
       "niveau_name": "Einsteiger + Mittlere",
@@ -69201,7 +69019,7 @@
       "from_date": "2027-02-03T08:45:00Z",
       "to_date": "2027-02-04T17:00:00Z",
       "niveau_name": "Einsteiger + Mittlere",
-      "cancelled": false
+      "cancelled": true
     },
     {
       "nid": 939647,
@@ -76470,20 +76288,6 @@
       "cancelled": false
     },
     {
-      "nid": 936744,
-      "sport_name": "Ski / Snowboard",
-      "title": "\"SNOWBOARD\" Andermatt Intermediate Weekend Freitag Abend - Sonntag",
-      "facility_name": null,
-      "location": "Andermatt",
-      "places_free": 3,
-      "places_max": 12,
-      "places_taken": 9,
-      "from_date": "2027-02-05T18:30:00Z",
-      "to_date": "2027-02-07T18:30:00Z",
-      "niveau_name": "Einsteiger 2 + Mittlere",
-      "cancelled": false
-    },
-    {
       "nid": 906812,
       "sport_name": "CrossFit",
       "title": "Intro",
@@ -76523,6 +76327,20 @@
       "from_date": "2027-02-05T18:30:00Z",
       "to_date": "2027-02-05T20:00:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 936744,
+      "sport_name": "Ski / Snowboard",
+      "title": "\"SNOWBOARD\" Andermatt Intermediate Weekend Freitag Abend - Sonntag",
+      "facility_name": null,
+      "location": "Andermatt",
+      "places_free": 2,
+      "places_max": 12,
+      "places_taken": 10,
+      "from_date": "2027-02-05T18:30:00Z",
+      "to_date": "2027-02-07T18:30:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
       "cancelled": false
     },
     {
@@ -76722,20 +76540,6 @@
       "cancelled": false
     },
     {
-      "nid": 1013489,
-      "sport_name": "Schneeschuhwandern",
-      "title": "Schneeschuh Tagestour 03",
-      "facility_name": null,
-      "location": "Je nach Verhältnissen (Ostschweiz, Toggenburg, Zentralschweiz)",
-      "places_free": 1,
-      "places_max": 6,
-      "places_taken": 5,
-      "from_date": "2027-02-06T08:00:00Z",
-      "to_date": "2027-02-06T18:00:00Z",
-      "niveau_name": "Einsteiger",
-      "cancelled": false
-    },
-    {
       "nid": 1022468,
       "sport_name": "Massage",
       "title": "Fortgeschrittenenkurs für entspannte Muskeln",
@@ -76747,6 +76551,20 @@
       "from_date": "2027-02-06T08:00:00Z",
       "to_date": "2027-02-06T16:00:00Z",
       "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1013489,
+      "sport_name": "Schneeschuhwandern",
+      "title": "Schneeschuh Tagestour 03",
+      "facility_name": null,
+      "location": "Je nach Verhältnissen (Ostschweiz, Toggenburg, Zentralschweiz)",
+      "places_free": 0,
+      "places_max": 6,
+      "places_taken": 6,
+      "from_date": "2027-02-06T08:00:00Z",
+      "to_date": "2027-02-06T18:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -104778,20 +104596,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021213,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-02-22T19:30:00Z",
-      "to_date": "2027-02-22T21:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021645,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -104799,6 +104603,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-02-22T19:30:00Z",
+      "to_date": "2027-02-22T21:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021213,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-02-22T19:30:00Z",
       "to_date": "2027-02-22T21:00:00Z",
@@ -107261,9 +107079,9 @@
       "title": "Einsteigerkurs Bauchtanz (Raks Sharki) ",
       "facility_name": "Sport Center Irchel",
       "location": "Sport Center Irchel",
-      "places_free": 35,
+      "places_free": 32,
       "places_max": 35,
-      "places_taken": 0,
+      "places_taken": 3,
       "from_date": "2027-02-27T12:30:00Z",
       "to_date": "2027-03-20T14:00:00Z",
       "niveau_name": "Einsteiger 1",
@@ -107295,6 +107113,20 @@
       "from_date": "2027-02-28T09:00:00Z",
       "to_date": "2027-02-28T12:00:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023710,
+      "sport_name": "Jazz Dance",
+      "title": "Training",
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 35,
+      "places_max": 35,
+      "places_taken": 0,
+      "from_date": "2027-02-28T09:30:00Z",
+      "to_date": "2027-02-28T11:00:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
       "cancelled": false
     },
     {
@@ -108082,20 +107914,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021218,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-03-01T19:30:00Z",
-      "to_date": "2027-03-01T21:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021655,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -108103,6 +107921,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-03-01T19:30:00Z",
+      "to_date": "2027-03-01T21:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021218,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-03-01T19:30:00Z",
       "to_date": "2027-03-01T21:00:00Z",
@@ -111022,20 +110854,6 @@
       "cancelled": false
     },
     {
-      "nid": 936754,
-      "sport_name": "Ski / Snowboard",
-      "title": "\"SNOWBOARD\" Andermatt Intermediate Weekend Freitag Abend - Sonntag",
-      "facility_name": null,
-      "location": "Andermatt",
-      "places_free": 1,
-      "places_max": 6,
-      "places_taken": 5,
-      "from_date": "2027-03-05T18:30:00Z",
-      "to_date": "2027-03-07T15:30:00Z",
-      "niveau_name": "Einsteiger 2 + Mittlere",
-      "cancelled": false
-    },
-    {
       "nid": 1022124,
       "sport_name": "Brazilian Jiu Jitsu",
       "title": "Training Basics",
@@ -111058,6 +110876,20 @@
       "places_free": 7,
       "places_max": 20,
       "places_taken": 13,
+      "from_date": "2027-03-05T18:30:00Z",
+      "to_date": "2027-03-07T15:30:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 936754,
+      "sport_name": "Ski / Snowboard",
+      "title": "\"SNOWBOARD\" Andermatt Intermediate Weekend Freitag Abend - Sonntag",
+      "facility_name": null,
+      "location": "Andermatt",
+      "places_free": 0,
+      "places_max": 6,
+      "places_taken": 6,
       "from_date": "2027-03-05T18:30:00Z",
       "to_date": "2027-03-07T15:30:00Z",
       "niveau_name": "Einsteiger 2 + Mittlere",
@@ -111341,6 +111173,20 @@
       "from_date": "2027-03-07T19:15:00Z",
       "to_date": "2027-03-07T20:30:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023709,
+      "sport_name": "Ski-/Snowboard- und Freeridetouren",
+      "title": "Auf Klimatouren in Airolo | neu",
+      "facility_name": null,
+      "location": "Je nach Verhältnissen",
+      "places_free": 16,
+      "places_max": 16,
+      "places_taken": 0,
+      "from_date": "2027-03-08T05:45:00Z",
+      "to_date": "2027-03-10T17:00:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -111974,20 +111820,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021223,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-03-08T19:30:00Z",
-      "to_date": "2027-03-08T21:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021665,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -111995,6 +111827,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-03-08T19:30:00Z",
+      "to_date": "2027-03-08T21:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021223,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-03-08T19:30:00Z",
       "to_date": "2027-03-08T21:00:00Z",
@@ -114415,9 +114261,9 @@
       "title": "\"SKI\" Andermatt Beginners Course",
       "facility_name": null,
       "location": "Andermatt",
-      "places_free": 14,
+      "places_free": 13,
       "places_max": 24,
-      "places_taken": 10,
+      "places_taken": 11,
       "from_date": "2027-03-13T08:30:00Z",
       "to_date": "2027-03-14T15:30:00Z",
       "niveau_name": "Einsteiger 1 + 2",
@@ -115236,20 +115082,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021228,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-03-15T19:30:00Z",
-      "to_date": "2027-03-15T21:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021675,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -115257,6 +115089,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-03-15T19:30:00Z",
+      "to_date": "2027-03-15T21:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021228,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-03-15T19:30:00Z",
       "to_date": "2027-03-15T21:00:00Z",
@@ -115964,6 +115810,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023714,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY01",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-03-17T08:00:00Z",
+      "to_date": "2027-03-23T11:30:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
       "nid": 1019609,
       "sport_name": "Ballett",
       "title": "Training",
@@ -116059,6 +115919,20 @@
       "from_date": "2027-03-17T12:30:00Z",
       "to_date": "2027-03-17T14:00:00Z",
       "niveau_name": "Einsteiger 1",
+      "cancelled": false
+    },
+    {
+      "nid": 1023715,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY02",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-03-17T12:30:00Z",
+      "to_date": "2027-03-23T16:00:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -117756,6 +117630,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023711,
+      "sport_name": "Jazz Dance",
+      "title": "Training",
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 35,
+      "places_max": 35,
+      "places_taken": 0,
+      "from_date": "2027-03-21T09:30:00Z",
+      "to_date": "2027-03-21T11:00:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1022658,
       "sport_name": "Zumba",
       "title": "Training",
@@ -118470,20 +118358,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021233,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-03-22T19:30:00Z",
-      "to_date": "2027-03-22T21:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021685,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -118491,6 +118365,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-03-22T19:30:00Z",
+      "to_date": "2027-03-22T21:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021233,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-03-22T19:30:00Z",
       "to_date": "2027-03-22T21:00:00Z",
@@ -120374,6 +120262,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023716,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY01",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-03-30T07:00:00Z",
+      "to_date": "2027-04-27T10:30:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1018841,
       "sport_name": "Jazz Dance",
       "title": "Training",
@@ -120525,6 +120427,20 @@
       "from_date": "2027-03-30T10:00:00Z",
       "to_date": "2027-03-30T11:30:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023717,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY01",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-03-30T10:45:00Z",
+      "to_date": "2027-04-27T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -121004,6 +120920,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023718,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY02",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-03-31T07:00:00Z",
+      "to_date": "2027-04-28T10:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1019619,
       "sport_name": "Ballett",
       "title": "Training",
@@ -121071,6 +121001,20 @@
       "from_date": "2027-03-31T10:30:00Z",
       "to_date": "2027-03-31T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023719,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY03",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-03-31T10:45:00Z",
+      "to_date": "2027-04-28T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -121620,6 +121564,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023720,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY02",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-04-01T10:45:00Z",
+      "to_date": "2027-04-29T14:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1019100,
       "sport_name": "Jazz Dance",
       "title": "Training",
@@ -121715,6 +121673,20 @@
       "from_date": "2027-04-01T14:30:00Z",
       "to_date": "2027-04-01T15:55:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023721,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY04",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-04-01T14:30:00Z",
+      "to_date": "2027-04-29T18:00:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -122138,6 +122110,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023722,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY05",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-04-02T07:00:00Z",
+      "to_date": "2027-04-30T10:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 936762,
       "sport_name": "Ski / Snowboard",
       "title": "\"SNOWBOARD\" Hoch-Ybrig Technik und Carving Tages-Workshop",
@@ -122264,6 +122250,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023723,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY03",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-04-02T10:45:00Z",
+      "to_date": "2027-04-30T14:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1021358,
       "sport_name": "Kickboxen",
       "title": "Training",
@@ -122373,6 +122373,20 @@
       "from_date": "2027-04-02T14:30:00Z",
       "to_date": "2027-04-02T15:15:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023724,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY06",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-04-02T14:30:00Z",
+      "to_date": "2027-04-30T18:00:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -122689,11 +122703,25 @@
       "title": "Zufallhütte im Martelltal (I) ",
       "facility_name": null,
       "location": "Südtirol",
-      "places_free": 6,
+      "places_free": 4,
       "places_max": 8,
-      "places_taken": 2,
+      "places_taken": 4,
       "from_date": "2027-04-05T06:00:00Z",
       "to_date": "2027-04-09T16:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023725,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY07",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-04-05T07:00:00Z",
+      "to_date": "2027-05-03T10:30:00Z",
       "niveau_name": "Mittlere",
       "cancelled": false
     },
@@ -122838,6 +122866,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023726,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY04",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-04-05T10:45:00Z",
+      "to_date": "2027-05-03T14:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1020844,
       "sport_name": "Boxen",
       "title": "Training",
@@ -122918,6 +122960,20 @@
       "places_taken": 0,
       "from_date": "2027-04-05T14:30:00Z",
       "to_date": "2027-04-05T16:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023727,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY08",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-04-05T14:30:00Z",
+      "to_date": "2027-05-03T18:00:00Z",
       "niveau_name": "Mittlere",
       "cancelled": false
     },
@@ -123328,20 +123384,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021241,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-04-05T18:30:00Z",
-      "to_date": "2027-04-05T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021701,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -123349,6 +123391,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-04-05T18:30:00Z",
+      "to_date": "2027-04-05T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021241,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-04-05T18:30:00Z",
       "to_date": "2027-04-05T20:00:00Z",
@@ -126268,20 +126324,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021246,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-04-12T18:30:00Z",
-      "to_date": "2027-04-12T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021711,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -126289,6 +126331,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-04-12T18:30:00Z",
+      "to_date": "2027-04-12T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021246,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-04-12T18:30:00Z",
       "to_date": "2027-04-12T20:00:00Z",
@@ -129208,20 +129264,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021251,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-04-19T18:30:00Z",
-      "to_date": "2027-04-19T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021721,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -129229,6 +129271,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-04-19T18:30:00Z",
+      "to_date": "2027-04-19T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021251,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-04-19T18:30:00Z",
       "to_date": "2027-04-19T20:00:00Z",
@@ -131546,6 +131602,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023712,
+      "sport_name": "Jazz Dance",
+      "title": "Training",
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 35,
+      "places_max": 35,
+      "places_taken": 0,
+      "from_date": "2027-04-25T08:30:00Z",
+      "to_date": "2027-04-25T10:00:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1022662,
       "sport_name": "Zumba",
       "title": "Training",
@@ -132190,20 +132260,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021256,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-04-26T18:30:00Z",
-      "to_date": "2027-04-26T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021731,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -132211,6 +132267,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-04-26T18:30:00Z",
+      "to_date": "2027-04-26T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021256,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-04-26T18:30:00Z",
       "to_date": "2027-04-26T20:00:00Z",
@@ -134234,6 +134304,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023728,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY05",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-05-02T10:45:00Z",
+      "to_date": "2027-06-06T14:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1022663,
       "sport_name": "Zumba",
       "title": "Training",
@@ -134245,6 +134329,20 @@
       "from_date": "2027-05-02T12:00:00Z",
       "to_date": "2027-05-02T12:55:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023729,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY06",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-05-02T14:30:00Z",
+      "to_date": "2027-06-06T18:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -134864,20 +134962,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021261,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-05-03T18:30:00Z",
-      "to_date": "2027-05-03T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021741,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -134885,6 +134969,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-05-03T18:30:00Z",
+      "to_date": "2027-05-03T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021261,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-05-03T18:30:00Z",
       "to_date": "2027-05-03T20:00:00Z",
@@ -134973,6 +135071,20 @@
       "from_date": "2027-05-04T06:30:00Z",
       "to_date": "2027-05-04T07:30:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023730,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY03",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-04T07:00:00Z",
+      "to_date": "2027-06-08T10:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -135071,6 +135183,20 @@
       "from_date": "2027-05-04T10:00:00Z",
       "to_date": "2027-05-04T11:30:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023731,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY09",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-04T10:45:00Z",
+      "to_date": "2027-06-01T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -135183,6 +135309,20 @@
       "from_date": "2027-05-04T14:30:00Z",
       "to_date": "2027-05-04T15:55:00Z",
       "niveau_name": "Einsteiger 2",
+      "cancelled": false
+    },
+    {
+      "nid": 1023732,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY04",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-04T14:30:00Z",
+      "to_date": "2027-06-07T14:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -135606,6 +135746,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023733,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY05",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-05T10:45:00Z",
+      "to_date": "2027-06-08T14:15:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
       "nid": 1019787,
       "sport_name": "Ballett",
       "title": "Training",
@@ -135673,6 +135827,20 @@
       "from_date": "2027-05-05T14:20:00Z",
       "to_date": "2027-05-05T15:35:00Z",
       "niveau_name": "Einsteiger 1 + 2",
+      "cancelled": false
+    },
+    {
+      "nid": 1023734,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY10",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-05T14:30:00Z",
+      "to_date": "2027-06-02T18:00:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -135998,6 +136166,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023735,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY11",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-07T07:00:00Z",
+      "to_date": "2027-06-04T10:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1019537,
       "sport_name": "Hip Hop",
       "title": "Training",
@@ -136110,6 +136292,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023736,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY07",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-05-07T10:45:00Z",
+      "to_date": "2027-06-04T14:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1021371,
       "sport_name": "Kickboxen",
       "title": "Training",
@@ -136205,6 +136401,20 @@
       "from_date": "2027-05-07T14:30:00Z",
       "to_date": "2027-05-07T15:55:00Z",
       "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023737,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY12",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-07T14:30:00Z",
+      "to_date": "2027-06-04T18:00:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -136488,6 +136698,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023738,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY08",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-05-10T07:00:00Z",
+      "to_date": "2027-06-07T10:30:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1021165,
       "sport_name": "Kickboxen",
       "title": "Training",
@@ -136597,6 +136821,20 @@
       "from_date": "2027-05-10T10:45:00Z",
       "to_date": "2027-05-10T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023739,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY13",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-05-10T10:45:00Z",
+      "to_date": "2027-06-14T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -137034,20 +137272,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021265,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-05-10T18:30:00Z",
-      "to_date": "2027-05-10T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021749,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -137055,6 +137279,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-05-10T18:30:00Z",
+      "to_date": "2027-05-10T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021265,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-05-10T18:30:00Z",
       "to_date": "2027-05-10T20:00:00Z",
@@ -141948,20 +142186,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021273,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-05-24T18:30:00Z",
-      "to_date": "2027-05-24T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021766,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -141969,6 +142193,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-05-24T18:30:00Z",
+      "to_date": "2027-05-24T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021273,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-05-24T18:30:00Z",
       "to_date": "2027-05-24T20:00:00Z",
@@ -144160,6 +144398,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023713,
+      "sport_name": "Jazz Dance",
+      "title": "Training",
+      "facility_name": "Sport Center Irchel",
+      "location": "Sport Center Irchel",
+      "places_free": 35,
+      "places_max": 35,
+      "places_taken": 0,
+      "from_date": "2027-05-30T08:30:00Z",
+      "to_date": "2027-05-30T10:00:00Z",
+      "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1022666,
       "sport_name": "Zumba",
       "title": "Training",
@@ -144748,20 +145000,6 @@
       "cancelled": false
     },
     {
-      "nid": 1021278,
-      "sport_name": "Kickboxen",
-      "title": "Training",
-      "facility_name": "Sport Center Hönggerberg",
-      "location": "Sport Center Hönggerberg",
-      "places_free": 30,
-      "places_max": 30,
-      "places_taken": 0,
-      "from_date": "2027-05-31T18:30:00Z",
-      "to_date": "2027-05-31T20:00:00Z",
-      "niveau_name": "Alle",
-      "cancelled": false
-    },
-    {
       "nid": 1021776,
       "sport_name": "Taekwondo",
       "title": "Training",
@@ -144769,6 +145007,20 @@
       "location": "Sport Center Hönggerberg",
       "places_free": 20,
       "places_max": 20,
+      "places_taken": 0,
+      "from_date": "2027-05-31T18:30:00Z",
+      "to_date": "2027-05-31T20:00:00Z",
+      "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1021278,
+      "sport_name": "Kickboxen",
+      "title": "Training",
+      "facility_name": "Sport Center Hönggerberg",
+      "location": "Sport Center Hönggerberg",
+      "places_free": 30,
+      "places_max": 30,
       "places_taken": 0,
       "from_date": "2027-05-31T18:30:00Z",
       "to_date": "2027-05-31T20:00:00Z",
@@ -147940,6 +148192,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023740,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY09",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-06-09T07:00:00Z",
+      "to_date": "2027-06-16T10:30:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1019678,
       "sport_name": "Ballett",
       "title": "Training",
@@ -147993,6 +148259,20 @@
       "from_date": "2027-06-09T10:30:00Z",
       "to_date": "2027-06-09T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023741,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY14",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-06-09T10:45:00Z",
+      "to_date": "2027-06-16T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -149169,6 +149449,20 @@
       "from_date": "2027-06-12T12:00:00Z",
       "to_date": "2027-06-19T08:00:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023742,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY06",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-06-12T14:30:00Z",
+      "to_date": "2027-06-18T18:00:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -150572,6 +150866,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023743,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY15",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-06-17T07:00:00Z",
+      "to_date": "2027-06-21T10:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1023521,
       "sport_name": "Testangebot",
       "title": "Körperzusammensetzung BIA",
@@ -150625,6 +150933,20 @@
       "from_date": "2027-06-17T10:15:00Z",
       "to_date": "2027-06-17T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023744,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY10",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-06-17T10:45:00Z",
+      "to_date": "2027-06-21T14:15:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -151409,6 +151731,20 @@
       "from_date": "2027-06-20T12:00:00Z",
       "to_date": "2027-06-20T12:55:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023745,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY16",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-06-20T14:30:00Z",
+      "to_date": "2027-06-24T18:00:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -153652,6 +153988,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023746,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY11",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-06-26T14:30:00Z",
+      "to_date": "2027-06-30T18:00:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1022670,
       "sport_name": "Zumba",
       "title": "Training",
@@ -155889,6 +156239,20 @@
       "from_date": "2027-07-03T08:15:00Z",
       "to_date": "2027-07-03T09:40:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023747,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY07",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-07-03T14:30:00Z",
+      "to_date": "2027-07-09T18:00:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -158146,6 +158510,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023748,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY17",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-07-11T14:30:00Z",
+      "to_date": "2027-07-15T18:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1022723,
       "sport_name": "Schwimmen",
       "title": "Allround",
@@ -158185,6 +158563,20 @@
       "from_date": "2027-07-12T10:15:00Z",
       "to_date": "2027-07-12T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023749,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY12",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-07-12T10:30:00Z",
+      "to_date": "2027-07-16T14:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -159462,6 +159854,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023750,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY08",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-07-17T14:30:00Z",
+      "to_date": "2027-07-23T18:00:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
       "nid": 1022725,
       "sport_name": "Schwimmen",
       "title": "Allround",
@@ -160470,6 +160876,34 @@
       "cancelled": false
     },
     {
+      "nid": 1023751,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY18",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-07-25T10:30:00Z",
+      "to_date": "2027-07-29T14:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023752,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY13",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-07-25T14:30:00Z",
+      "to_date": "2027-07-29T18:00:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1022727,
       "sport_name": "Schwimmen",
       "title": "Allround",
@@ -161282,6 +161716,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023753,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY09",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-08-02T10:30:00Z",
+      "to_date": "2027-08-09T14:00:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
       "nid": 1020253,
       "sport_name": "Flamenco",
       "title": "Training",
@@ -161321,6 +161769,20 @@
       "from_date": "2027-08-02T14:30:00Z",
       "to_date": "2027-08-02T16:00:00Z",
       "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023754,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY14",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-08-02T14:30:00Z",
+      "to_date": "2027-08-06T18:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -163004,6 +163466,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023755,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY19",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-08-09T14:30:00Z",
+      "to_date": "2027-08-13T18:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1022004,
       "sport_name": "Brazilian Jiu Jitsu",
       "title": "Training Basics",
@@ -164516,6 +164992,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023756,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY15",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-08-16T10:30:00Z",
+      "to_date": "2027-08-20T14:00:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1018621,
       "sport_name": "Windsurfen",
       "title": "Windsurfcamp Davos",
@@ -164568,6 +165058,20 @@
       "places_taken": 0,
       "from_date": "2027-08-16T14:30:00Z",
       "to_date": "2027-08-16T16:00:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023757,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY20",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-08-16T14:30:00Z",
+      "to_date": "2027-08-20T18:00:00Z",
       "niveau_name": "Mittlere",
       "cancelled": false
     },
@@ -166280,6 +166784,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023758,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY16",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-08-23T07:00:00Z",
+      "to_date": "2027-08-27T10:30:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1021202,
       "sport_name": "Kickboxen",
       "title": "Training",
@@ -166378,6 +166896,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023759,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY21",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-08-23T10:45:00Z",
+      "to_date": "2027-08-27T14:15:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1020259,
       "sport_name": "Flamenco",
       "title": "Training",
@@ -166417,6 +166949,20 @@
       "from_date": "2027-08-23T14:30:00Z",
       "to_date": "2027-08-23T16:00:00Z",
       "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023760,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY17",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-08-23T14:30:00Z",
+      "to_date": "2027-08-27T18:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -168464,6 +169010,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023761,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY10",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-08-29T14:30:00Z",
+      "to_date": "2027-09-04T18:00:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
       "nid": 1022735,
       "sport_name": "Schwimmen",
       "title": "Allround",
@@ -169399,6 +169959,20 @@
       "from_date": "2027-09-01T10:30:00Z",
       "to_date": "2027-09-01T11:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023762,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY22",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-01T10:45:00Z",
+      "to_date": "2027-09-05T14:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -170396,6 +170970,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023763,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY18",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-09-06T06:00:00Z",
+      "to_date": "2027-10-04T09:30:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1021207,
       "sport_name": "Kickboxen",
       "title": "Training",
@@ -170435,6 +171023,20 @@
       "from_date": "2027-09-06T09:45:00Z",
       "to_date": "2027-09-06T10:45:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023764,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY11",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-06T09:45:00Z",
+      "to_date": "2027-10-11T10:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -170519,6 +171121,20 @@
       "from_date": "2027-09-06T12:30:00Z",
       "to_date": "2027-09-06T13:15:00Z",
       "niveau_name": "Einsteiger 2 + Mittlere",
+      "cancelled": false
+    },
+    {
+      "nid": 1023765,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY12",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-06T13:30:00Z",
+      "to_date": "2027-10-13T14:00:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -170788,6 +171404,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023766,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY23",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-07T06:00:00Z",
+      "to_date": "2027-10-05T09:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1023481,
       "sport_name": "Testangebot",
       "title": "Körperzusammensetzung BIA",
@@ -170872,6 +171502,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023767,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY19",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-09-07T09:45:00Z",
+      "to_date": "2027-10-05T13:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1018940,
       "sport_name": "Jazz Dance",
       "title": "Training",
@@ -170897,6 +171541,20 @@
       "from_date": "2027-09-07T11:40:00Z",
       "to_date": "2027-09-07T13:20:00Z",
       "niveau_name": "Einsteiger 2",
+      "cancelled": false
+    },
+    {
+      "nid": 1023768,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY13",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-07T13:30:00Z",
+      "to_date": "2027-10-14T14:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -171278,6 +171936,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023769,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY24",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-08T09:45:00Z",
+      "to_date": "2027-10-06T13:15:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1020979,
       "sport_name": "Boxen",
       "title": "Training",
@@ -171345,6 +172017,20 @@
       "from_date": "2027-09-08T12:00:00Z",
       "to_date": "2027-09-08T13:30:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023770,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY20",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-09-08T13:30:00Z",
+      "to_date": "2027-10-06T17:00:00Z",
+      "niveau_name": "Einsteiger",
       "cancelled": false
     },
     {
@@ -171628,6 +172314,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023771,
+      "sport_name": "Segeln Yacht",
+      "title": "Grundkurs GKY21",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 5,
+      "places_max": 5,
+      "places_taken": 0,
+      "from_date": "2027-09-09T09:45:00Z",
+      "to_date": "2027-10-07T13:15:00Z",
+      "niveau_name": "Einsteiger",
+      "cancelled": false
+    },
+    {
       "nid": 1019463,
       "sport_name": "Hip Hop",
       "title": "Training",
@@ -171695,6 +172395,20 @@
       "from_date": "2027-09-09T13:15:00Z",
       "to_date": "2027-09-09T14:30:00Z",
       "niveau_name": "Einsteiger 1 + 2",
+      "cancelled": false
+    },
+    {
+      "nid": 1023772,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY14",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-09T13:30:00Z",
+      "to_date": "2027-10-13T10:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -171992,6 +172706,20 @@
       "cancelled": false
     },
     {
+      "nid": 1023773,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY25",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-10T06:00:00Z",
+      "to_date": "2027-10-08T09:30:00Z",
+      "niveau_name": "Mittlere",
+      "cancelled": false
+    },
+    {
       "nid": 1019567,
       "sport_name": "Hip Hop",
       "title": "Training",
@@ -172017,6 +172745,20 @@
       "from_date": "2027-09-10T09:30:00Z",
       "to_date": "2027-09-10T10:55:00Z",
       "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023774,
+      "sport_name": "Segeln Yacht",
+      "title": "Vertiefungskurs VKY26",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-10T09:45:00Z",
+      "to_date": "2027-10-08T13:15:00Z",
+      "niveau_name": "Mittlere",
       "cancelled": false
     },
     {
@@ -172115,6 +172857,20 @@
       "from_date": "2027-09-10T13:30:00Z",
       "to_date": "2027-09-10T15:00:00Z",
       "niveau_name": "Einsteiger 1",
+      "cancelled": false
+    },
+    {
+      "nid": 1023775,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY15",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-10T13:30:00Z",
+      "to_date": "2027-10-15T14:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -172269,6 +173025,20 @@
       "from_date": "2027-09-11T12:00:00Z",
       "to_date": "2027-09-18T08:00:00Z",
       "niveau_name": "Alle",
+      "cancelled": false
+    },
+    {
+      "nid": 1023776,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY16",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-09-11T13:30:00Z",
+      "to_date": "2027-10-15T10:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     },
     {
@@ -174523,6 +175293,62 @@
       "from_date": "2027-09-19T18:15:00Z",
       "to_date": "2027-09-19T19:30:00Z",
       "niveau_name": "Mittlere + Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023777,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY17",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-10-18T07:00:00Z",
+      "to_date": "2027-10-25T10:30:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023778,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY18",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-10-18T11:00:00Z",
+      "to_date": "2027-10-25T14:30:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023779,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY19",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-10-24T07:00:00Z",
+      "to_date": "2027-11-01T11:30:00Z",
+      "niveau_name": "Fortgeschrittene",
+      "cancelled": false
+    },
+    {
+      "nid": 1023780,
+      "sport_name": "Segeln Yacht",
+      "title": "D-Scheinkurs DKY20",
+      "facility_name": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "location": "Wassersportzentrum Tiefenbrunnen (WZT)",
+      "places_free": 4,
+      "places_max": 4,
+      "places_taken": 0,
+      "from_date": "2027-10-24T11:00:00Z",
+      "to_date": "2027-11-01T15:30:00Z",
+      "niveau_name": "Fortgeschrittene",
       "cancelled": false
     }
   ]
