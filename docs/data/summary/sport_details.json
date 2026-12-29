@@ -1,17 +1,17 @@
 {
   "ASVZ Academy": {
-    "avg_occupancy_pct": 55.3,
+    "avg_occupancy_pct": 56.0,
     "facility_count": 4,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 89.7,
-        "places_taken": 19,
+        "avg_occupancy_pct": 91.0,
+        "places_taken": 20,
         "places_max": 20,
         "data_points": 4,
         "by_hour": {
           "6": 88.9,
           "8": 87.5,
-          "16": 95.0
+          "16": 100.0
         }
       },
       "Sport Center Hönggerberg": {
@@ -45,31 +45,31 @@
     }
   },
   "Aerial Yoga & Fitness": {
-    "avg_occupancy_pct": 52.2,
+    "avg_occupancy_pct": 52.1,
     "facility_count": 3,
     "facilities": {
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 59.6,
+        "avg_occupancy_pct": 59.3,
         "places_taken": 0,
         "places_max": 19,
-        "data_points": 123,
+        "data_points": 122,
         "by_hour": {
-          "16": 98.2,
+          "16": 98.1,
           "17": 55.3,
           "18": 59.4,
           "19": 33.1
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 49.9,
+        "avg_occupancy_pct": 50.0,
         "places_taken": 0,
         "places_max": 19,
-        "data_points": 150,
+        "data_points": 149,
         "by_hour": {
           "7": 78.9,
           "8": 50.0,
           "9": 76.7,
-          "10": 44.9,
+          "10": 45.1,
           "11": 36.2,
           "16": 100.0,
           "17": 66.7,
@@ -137,18 +137,18 @@
     }
   },
   "Aikido": {
-    "avg_occupancy_pct": 8.4,
+    "avg_occupancy_pct": 7.8,
     "facility_count": 1,
     "facilities": {
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 8.4,
+        "avg_occupancy_pct": 7.8,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 114,
+        "data_points": 112,
         "by_hour": {
           "15": 15.0,
-          "16": 4.9,
-          "17": 8.4,
+          "16": 3.4,
+          "17": 7.8,
           "18": 10.2
         }
       }
@@ -189,7 +189,7 @@
     }
   },
   "Badminton": {
-    "avg_occupancy_pct": 55.9,
+    "avg_occupancy_pct": 55.4,
     "facility_count": 6,
     "facilities": {
       "Sport Center Fluntern": {
@@ -213,23 +213,23 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 57.4,
+        "avg_occupancy_pct": 56.7,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 123,
+        "data_points": 121,
         "by_hour": {
-          "17": 94.2,
-          "18": 68.0,
+          "17": 93.5,
+          "18": 67.2,
           "19": 45.4
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 52.7,
+        "avg_occupancy_pct": 51.6,
         "places_taken": 0,
         "places_max": 24,
-        "data_points": 38,
+        "data_points": 37,
         "by_hour": {
-          "11": 99.0,
+          "11": 100.0,
           "12": 46.3,
           "13": 48.4
         }
@@ -257,7 +257,7 @@
     }
   },
   "Ballett": {
-    "avg_occupancy_pct": 16.6,
+    "avg_occupancy_pct": 16.2,
     "facility_count": 4,
     "facilities": {
       "Sport Center Hönggerberg": {
@@ -275,28 +275,28 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 18.8,
+        "avg_occupancy_pct": 17.0,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 92,
+        "data_points": 90,
         "by_hour": {
-          "16": 15.4,
-          "17": 19.3,
+          "16": 12.0,
+          "17": 17.5,
           "18": 22.2
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 19.1,
+        "avg_occupancy_pct": 18.8,
         "places_taken": 0,
         "places_max": 40,
-        "data_points": 425,
+        "data_points": 423,
         "by_hour": {
           "6": 7.3,
           "7": 24.0,
           "8": 10.5,
           "9": 29.3,
           "10": 1.8,
-          "11": 11.2,
+          "11": 9.9,
           "12": 33.2,
           "13": 15.4,
           "14": 22.2,
@@ -306,40 +306,40 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 8.4,
+        "avg_occupancy_pct": 7.8,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 91,
+        "data_points": 89,
         "by_hour": {
           "9": 10.0,
-          "17": 6.7,
-          "18": 9.9,
+          "17": 5.1,
+          "18": 9.5,
           "19": 7.0
         }
       }
     }
   },
   "Basketball": {
-    "avg_occupancy_pct": 37.6,
+    "avg_occupancy_pct": 37.4,
     "facility_count": 6,
     "facilities": {
       "PH Zürich": {
-        "avg_occupancy_pct": 49.7,
+        "avg_occupancy_pct": 49.5,
         "places_taken": 0,
         "places_max": 12,
         "data_points": 41,
         "by_hour": {
-          "16": 89.3,
+          "16": 88.3,
           "17": 38.6
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 36.1,
+        "avg_occupancy_pct": 35.7,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 75,
+        "data_points": 74,
         "by_hour": {
-          "9": 55.8,
+          "9": 54.2,
           "10": 25.9,
           "11": 23.0,
           "13": 28.5,
@@ -350,12 +350,12 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 35.9,
+        "avg_occupancy_pct": 36.0,
         "places_taken": 6,
         "places_max": 60,
-        "data_points": 78,
+        "data_points": 77,
         "by_hour": {
-          "10": 27.1,
+          "10": 26.4,
           "11": 28.4,
           "13": 21.7,
           "16": 65.5,
@@ -363,10 +363,10 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 45.3,
+        "avg_occupancy_pct": 44.6,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 78,
+        "data_points": 77,
         "by_hour": {
           "10": 68.3,
           "11": 49.1,
@@ -387,12 +387,12 @@
         }
       },
       "Wädenswil Turnhalle Eidmatt": {
-        "avg_occupancy_pct": 9.9,
+        "avg_occupancy_pct": 9.6,
         "places_taken": 0,
         "places_max": 18,
-        "data_points": 19,
+        "data_points": 18,
         "by_hour": {
-          "15": 20.8,
+          "15": 22.2,
           "16": 7.0
         }
       }
@@ -495,11 +495,11 @@
         "avg_occupancy_pct": 27.2,
         "places_taken": 8,
         "places_max": 30,
-        "data_points": 58,
+        "data_points": 57,
         "by_hour": {
           "5": 8.3,
           "6": 4.5,
-          "9": 38.8,
+          "9": 41.7,
           "10": 36.1,
           "11": 40.6,
           "13": 26.7
@@ -546,7 +546,7 @@
     }
   },
   "Body Combat": {
-    "avg_occupancy_pct": 27.4,
+    "avg_occupancy_pct": 27.6,
     "facility_count": 7,
     "facilities": {
       "PH Zürich": {
@@ -583,30 +583,30 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 41.1,
+        "avg_occupancy_pct": 42.2,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 107,
+        "data_points": 106,
         "by_hour": {
           "7": 79.4,
           "8": 51.3,
-          "9": 35.4,
-          "10": 30.5,
+          "9": 37.1,
+          "10": 28.5,
           "11": 13.9,
           "12": 78.3,
-          "13": 20.0,
+          "13": 46.1,
           "16": 100.0,
           "17": 53.5,
           "18": 29.3
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 25.4,
+        "avg_occupancy_pct": 25.2,
         "places_taken": 0,
         "places_max": 80,
-        "data_points": 147,
+        "data_points": 146,
         "by_hour": {
-          "10": 34.3,
+          "10": 31.9,
           "11": 20.0,
           "12": 12.7,
           "13": 16.4,
@@ -641,7 +641,7 @@
     }
   },
   "BodyART": {
-    "avg_occupancy_pct": 22.4,
+    "avg_occupancy_pct": 22.2,
     "facility_count": 3,
     "facilities": {
       "CAB Move": {
@@ -655,13 +655,13 @@
         }
       },
       "PH Zürich": {
-        "avg_occupancy_pct": 37.9,
+        "avg_occupancy_pct": 38.0,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 34,
+        "data_points": 33,
         "by_hour": {
           "16": 98.3,
-          "17": 44.4,
+          "17": 45.0,
           "18": 15.0
         }
       },
@@ -678,23 +678,23 @@
     }
   },
   "Bodyfit 50plus": {
-    "avg_occupancy_pct": 6.0,
+    "avg_occupancy_pct": 5.8,
     "facility_count": 1,
     "facilities": {
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 6.0,
+        "avg_occupancy_pct": 5.8,
         "places_taken": 0,
         "places_max": 50,
-        "data_points": 18,
+        "data_points": 17,
         "by_hour": {
-          "7": 7.0,
+          "7": 6.0,
           "8": 5.7
         }
       }
     }
   },
   "Bodyforming": {
-    "avg_occupancy_pct": 30.6,
+    "avg_occupancy_pct": 30.4,
     "facility_count": 7,
     "facilities": {
       "CAB Move": {
@@ -709,39 +709,39 @@
         }
       },
       "PH Zürich": {
-        "avg_occupancy_pct": 42.1,
+        "avg_occupancy_pct": 42.2,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 34,
+        "data_points": 33,
         "by_hour": {
-          "10": 45.0,
+          "10": 47.2,
           "11": 19.2,
           "16": 75.0,
           "17": 53.8
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 31.2,
+        "avg_occupancy_pct": 30.8,
         "places_taken": 0,
         "places_max": 32,
-        "data_points": 92,
+        "data_points": 90,
         "by_hour": {
           "9": 44.0,
-          "10": 43.8,
+          "10": 42.4,
           "11": 45.3,
-          "12": 20.7,
+          "12": 18.1,
           "13": 15.5,
           "14": 26.6,
           "15": 26.4
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 24.9,
+        "avg_occupancy_pct": 26.1,
         "places_taken": 0,
         "places_max": 55,
         "data_points": 37,
         "by_hour": {
-          "8": 0.0,
+          "8": 47.3,
           "10": 0.0,
           "12": 15.8,
           "13": 8.2,
@@ -750,16 +750,16 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 39.5,
+        "avg_occupancy_pct": 38.5,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 71,
+        "data_points": 68,
         "by_hour": {
-          "6": 41.2,
+          "6": 42.8,
           "7": 24.6,
           "13": 40.6,
-          "14": 29.6,
-          "15": 46.6,
+          "14": 28.1,
+          "15": 43.4,
           "16": 57.1
         }
       },
@@ -791,16 +791,15 @@
     }
   },
   "Bogensport": {
-    "avg_occupancy_pct": 43.1,
+    "avg_occupancy_pct": 41.7,
     "facility_count": 1,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 43.1,
+        "avg_occupancy_pct": 41.7,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 41,
+        "data_points": 40,
         "by_hour": {
-          "15": 100.0,
           "16": 78.9,
           "17": 40.0,
           "18": 29.6
@@ -839,16 +838,16 @@
     }
   },
   "Boxen": {
-    "avg_occupancy_pct": 19.9,
+    "avg_occupancy_pct": 19.5,
     "facility_count": 4,
     "facilities": {
       "Rämibühl": {
-        "avg_occupancy_pct": 25.9,
+        "avg_occupancy_pct": 23.9,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 39,
+        "data_points": 38,
         "by_hour": {
-          "18": 13.3,
+          "18": 9.0,
           "19": 40.6
         }
       },
@@ -859,9 +858,9 @@
         "data_points": 94,
         "by_hour": {
           "9": 65.0,
-          "12": 42.5,
+          "12": 47.5,
           "15": 10.0,
-          "16": 13.0,
+          "16": 12.9,
           "17": 40.0
         }
       },
@@ -879,47 +878,47 @@
         }
       },
       "Toni-Areal": {
-        "avg_occupancy_pct": 15.3,
+        "avg_occupancy_pct": 14.3,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 44,
+        "data_points": 43,
         "by_hour": {
-          "10": 7.9,
+          "10": 5.7,
           "11": 24.2
         }
       }
     }
   },
   "Brazilian Jiu Jitsu": {
-    "avg_occupancy_pct": 18.7,
+    "avg_occupancy_pct": 18.6,
     "facility_count": 4,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 23.6,
+        "avg_occupancy_pct": 24.4,
         "places_taken": 0,
         "places_max": 20,
         "data_points": 72,
         "by_hour": {
           "10": 20.0,
           "11": 75.0,
-          "12": 75.0,
-          "13": 13.6,
+          "12": 100.0,
+          "13": 16.4,
           "14": 32.7,
           "15": 8.3,
           "16": 32.9
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 18.8,
+        "avg_occupancy_pct": 18.3,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 230,
+        "data_points": 228,
         "by_hour": {
           "9": 11.6,
           "10": 31.9,
           "11": 12.3,
-          "12": 16.7,
-          "13": 12.6,
+          "12": 15.1,
+          "13": 11.9,
           "14": 25.4,
           "15": 15.4,
           "16": 38.9
@@ -975,7 +974,7 @@
     }
   },
   "Burner Games": {
-    "avg_occupancy_pct": 60.7,
+    "avg_occupancy_pct": 60.4,
     "facility_count": 6,
     "facilities": {
       "Sport Center Fluntern": {
@@ -989,10 +988,10 @@
         }
       },
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 61.3,
+        "avg_occupancy_pct": 60.9,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 93,
+        "data_points": 92,
         "by_hour": {
           "16": 100.0,
           "17": 52.0
@@ -1008,22 +1007,22 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 64.6,
+        "avg_occupancy_pct": 64.2,
         "places_taken": 9,
         "places_max": 20,
         "data_points": 12,
         "by_hour": {
-          "15": 83.8,
+          "15": 82.5,
           "16": 55.0
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 81.9,
-        "places_taken": 23,
+        "avg_occupancy_pct": 82.3,
+        "places_taken": 24,
         "places_max": 24,
         "data_points": 11,
         "by_hour": {
-          "18": 80.2,
+          "18": 81.0,
           "19": 83.3
         }
       },
@@ -1055,16 +1054,16 @@
     }
   },
   "Calisthenics": {
-    "avg_occupancy_pct": 58.9,
+    "avg_occupancy_pct": 58.6,
     "facility_count": 4,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 63.2,
+        "avg_occupancy_pct": 62.7,
         "places_taken": 0,
         "places_max": 12,
         "data_points": 19,
         "by_hour": {
-          "18": 100.0,
+          "18": 97.9,
           "19": 53.3
         }
       },
@@ -1081,13 +1080,13 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 57.5,
+        "avg_occupancy_pct": 56.5,
         "places_taken": 0,
         "places_max": 24,
-        "data_points": 59,
+        "data_points": 57,
         "by_hour": {
           "16": 100.0,
-          "17": 58.1,
+          "17": 57.7,
           "18": 35.0
         }
       },
@@ -1121,7 +1120,7 @@
     }
   },
   "Circuit": {
-    "avg_occupancy_pct": 17.8,
+    "avg_occupancy_pct": 18.1,
     "facility_count": 3,
     "facilities": {
       "PH Zürich": {
@@ -1135,12 +1134,12 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 11.2,
-        "places_taken": 0,
+        "avg_occupancy_pct": 12.1,
+        "places_taken": 7,
         "places_max": 40,
         "data_points": 19,
         "by_hour": {
-          "12": 0.0,
+          "12": 17.5,
           "16": 22.1,
           "17": 9.8
         }
@@ -1158,16 +1157,16 @@
     }
   },
   "CrossFit": {
-    "avg_occupancy_pct": 30.8,
+    "avg_occupancy_pct": 30.7,
     "facility_count": 1,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 30.8,
+        "avg_occupancy_pct": 30.7,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 284,
+        "data_points": 281,
         "by_hour": {
-          "15": 53.9,
+          "15": 54.5,
           "16": 32.8,
           "17": 29.7,
           "18": 23.5,
@@ -1177,18 +1176,18 @@
     }
   },
   "Cycling Class": {
-    "avg_occupancy_pct": 53.2,
+    "avg_occupancy_pct": 53.0,
     "facility_count": 4,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 44.7,
+        "avg_occupancy_pct": 45.3,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 102,
+        "data_points": 101,
         "by_hour": {
-          "6": 43.0,
+          "6": 40.0,
           "7": 46.4,
-          "9": 37.0,
+          "9": 54.0,
           "10": 51.1,
           "11": 37.8,
           "17": 100.0,
@@ -1196,54 +1195,54 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 56.4,
+        "avg_occupancy_pct": 56.1,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 398,
+        "data_points": 393,
         "by_hour": {
-          "6": 84.0,
+          "6": 82.4,
           "7": 56.7,
-          "8": 57.8,
+          "8": 62.0,
           "9": 48.2,
-          "10": 46.7,
+          "10": 43.6,
           "11": 52.3,
           "14": 33.3,
           "16": 100.0,
-          "17": 56.3,
+          "17": 55.9,
           "18": 52.7
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 54.3,
+        "avg_occupancy_pct": 54.0,
         "places_taken": 24,
         "places_max": 50,
-        "data_points": 589,
+        "data_points": 581,
         "by_hour": {
-          "4": 76.3,
+          "4": 77.0,
           "5": 51.3,
           "6": 51.4,
           "7": 32.0,
-          "8": 89.0,
+          "8": 92.9,
           "9": 52.3,
-          "10": 65.3,
+          "10": 64.3,
           "11": 52.6,
-          "14": 94.0,
+          "14": 93.6,
           "15": 51.4,
-          "16": 52.8,
-          "17": 56.4,
-          "18": 46.4,
+          "16": 51.4,
+          "17": 55.9,
+          "18": 46.7,
           "19": 30.5
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 45.6,
+        "avg_occupancy_pct": 45.5,
         "places_taken": 24,
         "places_max": 24,
-        "data_points": 135,
+        "data_points": 133,
         "by_hour": {
           "7": 44.0,
           "8": 24.2,
-          "10": 50.9,
+          "10": 53.4,
           "11": 40.5,
           "14": 73.3,
           "15": 55.0,
@@ -1308,17 +1307,17 @@
     }
   },
   "Entspannen": {
-    "avg_occupancy_pct": 4.1,
+    "avg_occupancy_pct": 4.0,
     "facility_count": 3,
     "facilities": {
       "Relax CAB": {
-        "avg_occupancy_pct": 8.0,
+        "avg_occupancy_pct": 7.8,
         "places_taken": 0,
         "places_max": 44,
-        "data_points": 363,
+        "data_points": 358,
         "by_hour": {
-          "9": 5.9,
-          "10": 6.9,
+          "9": 6.3,
+          "10": 6.0,
           "11": 8.6,
           "12": 8.5
         }
@@ -1327,9 +1326,9 @@
         "avg_occupancy_pct": 2.4,
         "places_taken": 0,
         "places_max": 24,
-        "data_points": 182,
+        "data_points": 179,
         "by_hour": {
-          "10": 5.2,
+          "10": 5.1,
           "11": 2.6,
           "12": 1.5
         }
@@ -1338,11 +1337,11 @@
         "avg_occupancy_pct": 1.0,
         "places_taken": 0,
         "places_max": 36,
-        "data_points": 363,
+        "data_points": 358,
         "by_hour": {
-          "7": 0.7,
+          "7": 0.5,
           "8": 0.2,
-          "10": 3.0,
+          "10": 2.8,
           "11": 1.2,
           "12": 0.7
         }
@@ -1374,26 +1373,26 @@
         "avg_occupancy_pct": 8.5,
         "places_taken": 11,
         "places_max": 14,
-        "data_points": 38,
+        "data_points": 37,
         "by_hour": {
           "10": 11.1,
           "11": 4.4,
           "12": 78.6,
-          "15": 14.2,
+          "15": 16.7,
           "16": 5.8
         }
       }
     }
   },
   "Fitnessberatung": {
-    "avg_occupancy_pct": 71.8,
+    "avg_occupancy_pct": 71.7,
     "facility_count": 7,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 69.0,
+        "avg_occupancy_pct": 68.4,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 58,
+        "data_points": 57,
         "by_hour": {
           "10": 100.0,
           "11": 68.8,
@@ -1403,28 +1402,28 @@
         }
       },
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 71.9,
+        "avg_occupancy_pct": 72.6,
         "places_taken": 1,
         "places_max": 2,
-        "data_points": 64,
+        "data_points": 62,
         "by_hour": {
           "11": 75.0,
           "12": 75.0,
-          "15": 87.5,
-          "16": 59.6,
+          "15": 100.0,
+          "16": 60.0,
           "17": 81.8
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 75.8,
+        "avg_occupancy_pct": 75.7,
         "places_taken": 0,
         "places_max": 2,
-        "data_points": 223,
+        "data_points": 222,
         "by_hour": {
           "7": 100.0,
           "8": 96.2,
           "9": 86.7,
-          "10": 87.1,
+          "10": 86.7,
           "11": 41.9,
           "12": 100.0,
           "13": 56.2,
@@ -1437,7 +1436,7 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 73.3,
+        "avg_occupancy_pct": 73.7,
         "places_taken": 0,
         "places_max": 1,
         "data_points": 131,
@@ -1446,7 +1445,7 @@
           "11": 69.2,
           "12": 100.0,
           "14": 100.0,
-          "15": 79.2,
+          "15": 81.2,
           "16": 67.1,
           "17": 71.0
         }
@@ -1455,14 +1454,14 @@
         "avg_occupancy_pct": 72.8,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 228,
+        "data_points": 226,
         "by_hour": {
           "6": 75.0,
           "7": 67.4,
           "8": 62.0,
           "9": 66.7,
           "10": 100.0,
-          "11": 65.0,
+          "11": 65.8,
           "12": 73.3,
           "15": 100.0,
           "16": 77.9,
@@ -1471,27 +1470,27 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 66.3,
+        "avg_occupancy_pct": 65.6,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 95,
+        "data_points": 93,
         "by_hour": {
           "9": 100.0,
-          "10": 68.4,
+          "10": 66.7,
           "11": 46.7,
           "15": 100.0,
-          "16": 73.9,
+          "16": 72.7,
           "17": 61.3
         }
       },
       "Sport Center Wädenswil": {
-        "avg_occupancy_pct": 55.0,
+        "avg_occupancy_pct": 52.6,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 40,
+        "data_points": 38,
         "by_hour": {
           "15": 100.0,
-          "16": 55.0,
+          "16": 52.6,
           "17": 43.8
         }
       }
@@ -1594,30 +1593,30 @@
     }
   },
   "Functional Performance Training": {
-    "avg_occupancy_pct": 85.5,
+    "avg_occupancy_pct": 86.3,
     "facility_count": 3,
     "facilities": {
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 97.2,
+        "avg_occupancy_pct": 97.0,
         "places_taken": 12,
         "places_max": 12,
-        "data_points": 69,
+        "data_points": 68,
         "by_hour": {
-          "10": 97.5,
+          "10": 96.7,
           "11": 100.0,
-          "15": 99.2,
+          "15": 98.5,
           "16": 95.2,
           "17": 98.4
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 83.6,
-        "places_taken": 0,
+        "avg_occupancy_pct": 84.5,
+        "places_taken": 5,
         "places_max": 12,
         "data_points": 103,
         "by_hour": {
-          "9": 29.2,
-          "10": 75.0,
+          "9": 54.2,
+          "10": 83.3,
           "11": 84.4,
           "14": 83.3,
           "15": 94.2,
@@ -1626,14 +1625,14 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 59.6,
+        "avg_occupancy_pct": 62.2,
         "places_taken": 9,
         "places_max": 10,
-        "data_points": 24,
+        "data_points": 23,
         "by_hour": {
           "10": 93.3,
           "11": 96.7,
-          "15": 37.5,
+          "15": 50.0,
           "16": 16.2
         }
       }
@@ -1695,7 +1694,7 @@
     }
   },
   "Fussball": {
-    "avg_occupancy_pct": 52.3,
+    "avg_occupancy_pct": 52.1,
     "facility_count": 6,
     "facilities": {
       "Messehalle 9": {
@@ -1720,14 +1719,14 @@
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 50.7,
+        "avg_occupancy_pct": 50.9,
         "places_taken": 0,
         "places_max": 24,
-        "data_points": 154,
+        "data_points": 152,
         "by_hour": {
           "7": 50.0,
           "9": 26.2,
-          "10": 30.5,
+          "10": 29.9,
           "11": 43.1,
           "13": 87.5,
           "14": 81.5,
@@ -1738,26 +1737,26 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 57.7,
+        "avg_occupancy_pct": 56.4,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 63,
+        "data_points": 60,
         "by_hour": {
-          "10": 29.7,
+          "10": 22.9,
           "11": 49.6,
           "14": 20.0,
-          "18": 97.8,
+          "18": 97.3,
           "19": 54.8
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 51.4,
+        "avg_occupancy_pct": 51.6,
         "places_taken": 0,
-        "places_max": 13,
-        "data_points": 41,
+        "places_max": 14,
+        "data_points": 40,
         "by_hour": {
           "17": 86.6,
-          "18": 44.4,
+          "18": 44.6,
           "19": 43.7
         }
       },
@@ -1802,7 +1801,7 @@
     }
   },
   "Handball": {
-    "avg_occupancy_pct": 54.4,
+    "avg_occupancy_pct": 53.8,
     "facility_count": 3,
     "facilities": {
       "PH Zürich": {
@@ -1829,12 +1828,12 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 53.7,
+        "avg_occupancy_pct": 51.9,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 19,
+        "data_points": 18,
         "by_hour": {
-          "16": 91.7,
+          "16": 93.3,
           "17": 43.6
         }
       }
@@ -1867,28 +1866,28 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 12.8,
+        "avg_occupancy_pct": 12.9,
         "places_taken": 0,
         "places_max": 40,
-        "data_points": 294,
+        "data_points": 291,
         "by_hour": {
           "8": 15.3,
           "9": 38.5,
-          "10": 4.1,
+          "10": 3.2,
           "11": 17.7,
           "16": 6.4,
-          "17": 11.8,
-          "18": 13.7,
+          "17": 12.0,
+          "18": 13.9,
           "19": 2.5
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 8.7,
+        "avg_occupancy_pct": 8.4,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 87,
+        "data_points": 86,
         "by_hour": {
-          "14": 6.2,
+          "14": 4.8,
           "15": 14.6,
           "16": 3.5,
           "17": 11.0
@@ -1897,7 +1896,7 @@
     }
   },
   "Jazz Dance": {
-    "avg_occupancy_pct": 10.1,
+    "avg_occupancy_pct": 10.0,
     "facility_count": 4,
     "facilities": {
       "Sport Center Hönggerberg": {
@@ -1937,19 +1936,19 @@
         "avg_occupancy_pct": 9.1,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 622,
+        "data_points": 614,
         "by_hour": {
           "6": 6.0,
           "7": 8.5,
           "8": 8.0,
           "9": 4.7,
-          "10": 5.6,
+          "10": 5.5,
           "11": 11.6,
           "13": 15.4,
-          "14": 10.5,
-          "15": 8.6,
+          "14": 11.0,
+          "15": 9.4,
           "16": 29.2,
-          "17": 14.5,
+          "17": 12.0,
           "18": 26.2
         }
       },
@@ -1966,28 +1965,28 @@
     }
   },
   "Ju-Jitsu / Selbstverteidigung": {
-    "avg_occupancy_pct": 11.0,
+    "avg_occupancy_pct": 10.8,
     "facility_count": 4,
     "facilities": {
       "Rämibühl": {
-        "avg_occupancy_pct": 8.3,
+        "avg_occupancy_pct": 8.2,
         "places_taken": 0,
         "places_max": 40,
         "data_points": 103,
         "by_hour": {
-          "16": 4.1,
+          "16": 4.0,
           "17": 12.3
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 11.6,
+        "avg_occupancy_pct": 11.5,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 50,
+        "data_points": 49,
         "by_hour": {
           "9": 50.0,
           "10": 65.0,
-          "17": 4.9,
+          "17": 4.4,
           "18": 15.9
         }
       },
@@ -2002,20 +2001,20 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 20.7,
+        "avg_occupancy_pct": 19.6,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 28,
+        "data_points": 27,
         "by_hour": {
           "9": 65.0,
-          "16": 17.1,
+          "16": 14.6,
           "17": 21.2
         }
       }
     }
   },
   "Judo": {
-    "avg_occupancy_pct": 21.2,
+    "avg_occupancy_pct": 21.1,
     "facility_count": 3,
     "facilities": {
       "Sport Center Hönggerberg": {
@@ -2032,23 +2031,23 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 22.2,
+        "avg_occupancy_pct": 22.1,
         "places_taken": 0,
         "places_max": 20,
         "data_points": 168,
         "by_hour": {
-          "16": 14.0,
-          "17": 24.0,
+          "16": 13.9,
+          "17": 23.9,
           "18": 29.0
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 13.9,
+        "avg_occupancy_pct": 12.5,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 27,
+        "data_points": 26,
         "by_hour": {
-          "14": 10.4,
+          "14": 7.3,
           "15": 17.7
         }
       }
@@ -2123,7 +2122,7 @@
     }
   },
   "Kickboxen": {
-    "avg_occupancy_pct": 21.6,
+    "avg_occupancy_pct": 21.5,
     "facility_count": 4,
     "facilities": {
       "Sport Center Hönggerberg": {
@@ -2133,8 +2132,8 @@
         "data_points": 93,
         "by_hour": {
           "11": 90.0,
-          "13": 57.5,
-          "14": 12.0,
+          "13": 62.5,
+          "14": 11.7,
           "15": 40.0,
           "18": 10.0,
           "19": 26.8
@@ -2152,19 +2151,19 @@
           "13": 29.6,
           "16": 12.0,
           "17": 39.9,
-          "18": 13.0,
+          "18": 12.9,
           "19": 25.5
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 23.4,
+        "avg_occupancy_pct": 22.8,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 95,
+        "data_points": 94,
         "by_hour": {
           "8": 13.0,
           "9": 29.4,
-          "10": 14.7,
+          "10": 12.0,
           "11": 37.9,
           "12": 50.0,
           "13": 0.0
@@ -2183,18 +2182,18 @@
     }
   },
   "Klettern": {
-    "avg_occupancy_pct": 35.2,
+    "avg_occupancy_pct": 35.4,
     "facility_count": 4,
     "facilities": {
       "Unknown": {
-        "avg_occupancy_pct": 44.4,
-        "places_taken": 4,
+        "avg_occupancy_pct": 47.2,
+        "places_taken": 5,
         "places_max": 6,
         "data_points": 6,
         "by_hour": {
           "5": 100.0,
           "6": 16.7,
-          "7": 66.7,
+          "7": 83.3,
           "8": 33.3
         }
       },
@@ -2242,9 +2241,9 @@
         "avg_occupancy_pct": 4.7,
         "places_taken": 0,
         "places_max": 120,
-        "data_points": 51,
+        "data_points": 50,
         "by_hour": {
-          "10": 8.3,
+          "10": 8.5,
           "11": 4.6,
           "15": 4.2,
           "16": 3.5
@@ -2276,23 +2275,23 @@
         "avg_occupancy_pct": 9.6,
         "places_taken": 0,
         "places_max": 120,
-        "data_points": 96,
+        "data_points": 94,
         "by_hour": {
-          "10": 22.1,
+          "10": 23.3,
           "11": 9.9,
-          "16": 8.0,
+          "16": 6.8,
           "17": 5.4
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 15.4,
+        "avg_occupancy_pct": 15.6,
         "places_taken": 0,
         "places_max": 120,
-        "data_points": 143,
+        "data_points": 142,
         "by_hour": {
           "10": 13.1,
           "11": 7.0,
-          "15": 19.7,
+          "15": 23.0,
           "16": 16.6,
           "17": 12.1,
           "18": 42.7
@@ -2302,23 +2301,23 @@
         "avg_occupancy_pct": 7.7,
         "places_taken": 0,
         "places_max": 250,
-        "data_points": 510,
+        "data_points": 505,
         "by_hour": {
           "9": 11.6,
-          "10": 6.3,
+          "10": 6.0,
           "11": 7.7,
           "14": 5.4,
           "15": 6.9,
-          "16": 6.5,
-          "17": 10.7,
+          "16": 6.4,
+          "17": 10.8,
           "18": 8.2
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 15.3,
+        "avg_occupancy_pct": 15.1,
         "places_taken": 24,
         "places_max": 30,
-        "data_points": 117,
+        "data_points": 116,
         "by_hour": {
           "8": 80.0,
           "9": 21.0,
@@ -2326,7 +2325,7 @@
           "14": 28.9,
           "15": 17.7,
           "16": 9.6,
-          "17": 25.8,
+          "17": 24.4,
           "18": 17.7
         }
       },
@@ -2343,16 +2342,16 @@
     }
   },
   "Kung Fu": {
-    "avg_occupancy_pct": 9.4,
+    "avg_occupancy_pct": 8.7,
     "facility_count": 2,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 9.1,
+        "avg_occupancy_pct": 6.8,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 39,
+        "data_points": 37,
         "by_hour": {
-          "17": 11.7,
+          "17": 6.2,
           "18": 7.2
         }
       },
@@ -2369,34 +2368,34 @@
     }
   },
   "Langlauf": {
-    "avg_occupancy_pct": 75.7,
+    "avg_occupancy_pct": 75.9,
     "facility_count": 2,
     "facilities": {
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 94.9,
+        "avg_occupancy_pct": 94.4,
         "places_taken": 4,
         "places_max": 12,
-        "data_points": 13,
+        "data_points": 12,
         "by_hour": {
           "16": 100.0,
           "17": 92.6
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 72.1,
-        "places_taken": 3,
+        "avg_occupancy_pct": 72.7,
+        "places_taken": 6,
         "places_max": 14,
         "data_points": 69,
         "by_hour": {
           "8": 66.5,
-          "9": 72.7,
+          "9": 73.6,
           "10": 83.3
         }
       }
     }
   },
   "Les Mills Core": {
-    "avg_occupancy_pct": 35.7,
+    "avg_occupancy_pct": 35.8,
     "facility_count": 5,
     "facilities": {
       "PH Zürich": {
@@ -2412,12 +2411,12 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 45.5,
+        "avg_occupancy_pct": 45.9,
         "places_taken": 18,
         "places_max": 55,
-        "data_points": 75,
+        "data_points": 74,
         "by_hour": {
-          "6": 23.8,
+          "6": 25.0,
           "7": 16.5,
           "8": 100.0,
           "9": 56.2,
@@ -2437,12 +2436,12 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 20.8,
+        "avg_occupancy_pct": 20.2,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 20,
+        "data_points": 19,
         "by_hour": {
-          "15": 25.8,
+          "15": 23.3,
           "16": 20.4,
           "17": 6.7
         }
@@ -2479,26 +2478,26 @@
     }
   },
   "Manege": {
-    "avg_occupancy_pct": 49.8,
+    "avg_occupancy_pct": 49.5,
     "facility_count": 3,
     "facilities": {
       "PH Zürich": {
-        "avg_occupancy_pct": 53.6,
+        "avg_occupancy_pct": 53.5,
         "places_taken": 0,
         "places_max": 18,
         "data_points": 57,
         "by_hour": {
-          "17": 87.4,
+          "17": 87.1,
           "18": 44.6
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 44.5,
+        "avg_occupancy_pct": 43.6,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 80,
+        "data_points": 76,
         "by_hour": {
-          "17": 69.3,
+          "17": 71.5,
           "18": 38.3
         }
       },
@@ -2515,33 +2514,33 @@
     }
   },
   "Massage": {
-    "avg_occupancy_pct": 61.1,
+    "avg_occupancy_pct": 66.7,
     "facility_count": 1,
     "facilities": {
       "Unknown": {
-        "avg_occupancy_pct": 61.1,
+        "avg_occupancy_pct": 66.7,
         "places_taken": 4,
         "places_max": 12,
         "data_points": 3,
         "by_hour": {
           "8": 33.3,
-          "16": 75.0
+          "16": 83.3
         }
       }
     }
   },
   "Meditation": {
-    "avg_occupancy_pct": 5.6,
+    "avg_occupancy_pct": 5.5,
     "facility_count": 4,
     "facilities": {
       "Relax CAB": {
-        "avg_occupancy_pct": 7.6,
+        "avg_occupancy_pct": 7.4,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 182,
+        "data_points": 179,
         "by_hour": {
-          "10": 26.1,
-          "11": 9.9,
+          "10": 25.0,
+          "11": 10.0,
           "12": 0.2
         }
       },
@@ -2549,9 +2548,9 @@
         "avg_occupancy_pct": 0.7,
         "places_taken": 0,
         "places_max": 24,
-        "data_points": 91,
+        "data_points": 89,
         "by_hour": {
-          "10": 1.6,
+          "10": 1.8,
           "11": 0.5
         }
       },
@@ -2576,11 +2575,11 @@
     }
   },
   "Mixed Martial Arts": {
-    "avg_occupancy_pct": 16.9,
+    "avg_occupancy_pct": 16.6,
     "facility_count": 3,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 16.5,
+        "avg_occupancy_pct": 16.7,
         "places_taken": 0,
         "places_max": 24,
         "data_points": 48,
@@ -2588,7 +2587,7 @@
           "10": 8.4,
           "11": 20.8,
           "12": 100.0,
-          "15": 70.0
+          "15": 80.0
         }
       },
       "Sport Center Irchel": {
@@ -2602,14 +2601,14 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 18.9,
+        "avg_occupancy_pct": 18.3,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 108,
+        "data_points": 107,
         "by_hour": {
           "8": 0.0,
-          "9": 41.7,
-          "10": 12.1,
+          "9": 43.3,
+          "10": 10.7,
           "11": 27.2,
           "12": 0.0
         }
@@ -2682,10 +2681,10 @@
     "facility_count": 6,
     "facilities": {
       "PH Zürich": {
-        "avg_occupancy_pct": 66.7,
+        "avg_occupancy_pct": 64.7,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 18,
+        "data_points": 17,
         "by_hour": {
           "16": 100.0,
           "17": 57.1
@@ -2695,9 +2694,9 @@
         "avg_occupancy_pct": 49.9,
         "places_taken": 16,
         "places_max": 16,
-        "data_points": 308,
+        "data_points": 305,
         "by_hour": {
-          "5": 45.7,
+          "5": 52.4,
           "6": 29.7,
           "7": 47.7,
           "8": 57.6,
@@ -2706,41 +2705,41 @@
           "11": 56.2,
           "12": 39.2,
           "13": 91.7,
-          "14": 44.9,
-          "15": 48.1,
+          "14": 44.3,
+          "15": 47.4,
           "16": 58.1,
           "17": 53.3
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 53.4,
+        "avg_occupancy_pct": 54.7,
         "places_taken": 0,
         "places_max": 55,
-        "data_points": 280,
+        "data_points": 279,
         "by_hour": {
           "7": 77.4,
           "8": 48.6,
-          "9": 55.3,
-          "10": 50.8,
-          "11": 43.9,
+          "9": 57.5,
+          "10": 52.7,
+          "11": 43.0,
           "12": 48.1,
           "13": 53.3,
-          "14": 80.3,
-          "15": 60.0,
+          "14": 94.8,
+          "15": 64.2,
           "16": 61.1,
           "17": 56.2
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 50.0,
+        "avg_occupancy_pct": 49.7,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 515,
+        "data_points": 511,
         "by_hour": {
           "5": 81.0,
           "6": 46.3,
-          "7": 46.6,
-          "8": 36.1,
+          "7": 46.3,
+          "8": 35.1,
           "9": 50.2,
           "10": 51.6,
           "11": 52.0,
@@ -2749,20 +2748,20 @@
           "15": 54.3,
           "16": 100.0,
           "17": 63.2,
-          "18": 57.7,
+          "18": 55.9,
           "19": 41.1
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 55.2,
+        "avg_occupancy_pct": 55.1,
         "places_taken": 30,
         "places_max": 30,
-        "data_points": 181,
+        "data_points": 180,
         "by_hour": {
           "7": 36.7,
           "8": 98.1,
           "9": 51.3,
-          "10": 65.2,
+          "10": 64.3,
           "11": 43.7,
           "15": 100.0,
           "16": 58.4,
@@ -2771,14 +2770,14 @@
         }
       },
       "Toni-Areal": {
-        "avg_occupancy_pct": 52.9,
+        "avg_occupancy_pct": 52.5,
         "places_taken": 0,
         "places_max": 29,
-        "data_points": 111,
+        "data_points": 110,
         "by_hour": {
           "5": 49.3,
           "6": 31.0,
-          "15": 99.1,
+          "15": 98.9,
           "16": 61.1,
           "17": 68.2,
           "18": 53.3
@@ -2812,44 +2811,44 @@
     }
   },
   "Paddeln": {
-    "avg_occupancy_pct": 78.0,
+    "avg_occupancy_pct": 81.2,
     "facility_count": 1,
     "facilities": {
       "Badi Wollishofen": {
-        "avg_occupancy_pct": 78.0,
+        "avg_occupancy_pct": 81.2,
         "places_taken": 20,
         "places_max": 20,
-        "data_points": 5,
+        "data_points": 4,
         "by_hour": {
           "11": 100.0,
-          "16": 72.5
+          "16": 75.0
         }
       }
     }
   },
   "Padel": {
-    "avg_occupancy_pct": 42.7,
+    "avg_occupancy_pct": 41.7,
     "facility_count": 2,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 43.9,
+        "avg_occupancy_pct": 42.9,
         "places_taken": 0,
         "places_max": 7,
-        "data_points": 492,
+        "data_points": 479,
         "by_hour": {
-          "6": 35.3,
-          "7": 32.9,
-          "8": 34.6,
-          "9": 31.0,
+          "6": 31.2,
+          "7": 30.9,
+          "8": 32.9,
+          "9": 30.0,
           "10": 40.6,
-          "11": 49.4,
-          "12": 49.0,
+          "11": 48.1,
+          "12": 48.9,
           "13": 50.0,
-          "14": 58.7,
-          "15": 48.7,
-          "16": 39.7,
-          "17": 58.3,
-          "18": 41.7,
+          "14": 58.9,
+          "15": 47.4,
+          "16": 38.0,
+          "17": 57.0,
+          "18": 40.2,
           "19": 20.0
         }
       },
@@ -2870,16 +2869,16 @@
     }
   },
   "Parkour": {
-    "avg_occupancy_pct": 38.6,
+    "avg_occupancy_pct": 37.4,
     "facility_count": 2,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 45.4,
+        "avg_occupancy_pct": 43.4,
         "places_taken": 0,
         "places_max": 12,
-        "data_points": 20,
+        "data_points": 19,
         "by_hour": {
-          "17": 81.2,
+          "17": 80.6,
           "18": 36.5
         }
       },
@@ -2896,21 +2895,21 @@
     }
   },
   "Pilates": {
-    "avg_occupancy_pct": 46.9,
+    "avg_occupancy_pct": 46.8,
     "facility_count": 8,
     "facilities": {
       "CAB Move": {
-        "avg_occupancy_pct": 45.7,
+        "avg_occupancy_pct": 45.4,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 289,
+        "data_points": 287,
         "by_hour": {
           "5": 25.6,
-          "6": 25.8,
+          "6": 22.2,
           "7": 36.1,
           "8": 41.1,
           "9": 48.8,
-          "10": 63.8,
+          "10": 62.7,
           "11": 46.4,
           "12": 48.5,
           "15": 81.2,
@@ -2921,12 +2920,12 @@
         }
       },
       "Neumarkt Oerlikon": {
-        "avg_occupancy_pct": 12.0,
+        "avg_occupancy_pct": 11.4,
         "places_taken": 0,
         "places_max": 22,
-        "data_points": 17,
+        "data_points": 16,
         "by_hour": {
-          "10": 13.6,
+          "10": 10.6,
           "11": 11.5
         }
       },
@@ -2942,24 +2941,24 @@
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 53.2,
+        "avg_occupancy_pct": 53.8,
         "places_taken": 0,
         "places_max": 32,
-        "data_points": 114,
+        "data_points": 113,
         "by_hour": {
           "9": 57.6,
-          "10": 46.5,
+          "10": 45.5,
           "11": 55.8,
           "14": 100.0,
-          "15": 58.8,
+          "15": 63.8,
           "16": 47.0
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 43.3,
+        "avg_occupancy_pct": 42.9,
         "places_taken": 0,
         "places_max": 55,
-        "data_points": 238,
+        "data_points": 236,
         "by_hour": {
           "6": 15.3,
           "7": 24.7,
@@ -2968,8 +2967,8 @@
           "11": 42.0,
           "12": 46.9,
           "13": 50.2,
-          "14": 47.0,
-          "15": 49.8,
+          "14": 46.3,
+          "15": 48.8,
           "16": 47.2,
           "17": 66.7,
           "18": 56.9
@@ -2987,10 +2986,10 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 50.1,
+        "avg_occupancy_pct": 49.8,
         "places_taken": 3,
         "places_max": 25,
-        "data_points": 90,
+        "data_points": 89,
         "by_hour": {
           "8": 20.0,
           "9": 34.0,
@@ -2998,20 +2997,20 @@
           "11": 44.5,
           "15": 64.0,
           "16": 46.9,
-          "17": 95.0,
+          "17": 100.0,
           "18": 49.7
         }
       },
       "Toni-Areal": {
-        "avg_occupancy_pct": 54.9,
+        "avg_occupancy_pct": 54.5,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 89,
+        "data_points": 88,
         "by_hour": {
           "7": 98.3,
           "8": 65.6,
           "9": 57.1,
-          "10": 79.5,
+          "10": 76.7,
           "11": 56.4,
           "16": 47.5,
           "17": 13.6
@@ -3020,18 +3019,18 @@
     }
   },
   "Ragga": {
-    "avg_occupancy_pct": 13.4,
+    "avg_occupancy_pct": 12.9,
     "facility_count": 1,
     "facilities": {
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 13.4,
+        "avg_occupancy_pct": 12.9,
         "places_taken": 0,
         "places_max": 40,
-        "data_points": 63,
+        "data_points": 62,
         "by_hour": {
           "14": 10.3,
           "15": 17.1,
-          "17": 30.8,
+          "17": 27.2,
           "18": 9.2
         }
       }
@@ -3078,37 +3077,37 @@
     }
   },
   "Rowing Class": {
-    "avg_occupancy_pct": 54.4,
+    "avg_occupancy_pct": 54.0,
     "facility_count": 2,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 45.3,
+        "avg_occupancy_pct": 44.4,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 102,
+        "data_points": 100,
         "by_hour": {
-          "10": 47.6,
+          "10": 40.8,
           "11": 44.2,
           "15": 62.2,
           "16": 42.8,
-          "17": 51.5,
+          "17": 48.9,
           "18": 35.9
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 56.9,
+        "avg_occupancy_pct": 56.6,
         "places_taken": 0,
         "places_max": 15,
-        "data_points": 372,
+        "data_points": 366,
         "by_hour": {
-          "5": 68.6,
+          "5": 72.2,
           "6": 48.7,
           "7": 100.0,
           "8": 46.2,
-          "10": 98.1,
+          "10": 97.9,
           "11": 53.9,
-          "15": 73.3,
-          "16": 69.0,
+          "15": 78.9,
+          "16": 68.3,
           "17": 55.6,
           "18": 44.2
         }
@@ -3143,20 +3142,20 @@
     }
   },
   "Running": {
-    "avg_occupancy_pct": 29.9,
+    "avg_occupancy_pct": 29.6,
     "facility_count": 6,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 27.1,
+        "avg_occupancy_pct": 26.3,
         "places_taken": 0,
         "places_max": 999,
-        "data_points": 88,
+        "data_points": 86,
         "by_hour": {
           "7": 33.3,
           "8": 23.3,
           "10": 31.7,
           "11": 9.3,
-          "16": 59.2,
+          "16": 58.7,
           "17": 25.1,
           "18": 15.0
         }
@@ -3221,18 +3220,18 @@
     }
   },
   "Rückenfit": {
-    "avg_occupancy_pct": 25.5,
+    "avg_occupancy_pct": 25.6,
     "facility_count": 4,
     "facilities": {
       "CAB Move": {
-        "avg_occupancy_pct": 8.0,
+        "avg_occupancy_pct": 7.7,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 37,
+        "data_points": 36,
         "by_hour": {
           "7": 15.0,
           "8": 1.7,
-          "11": 17.5,
+          "11": 16.7,
           "12": 9.6
         }
       },
@@ -3248,12 +3247,12 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 18.8,
+        "avg_occupancy_pct": 18.6,
         "places_taken": 0,
         "places_max": 35,
-        "data_points": 36,
+        "data_points": 35,
         "by_hour": {
-          "8": 21.4,
+          "8": 20.0,
           "9": 10.2,
           "10": 35.3,
           "11": 22.8
@@ -3278,27 +3277,27 @@
     "facility_count": 5,
     "facilities": {
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 23.4,
+        "avg_occupancy_pct": 22.7,
         "places_taken": 0,
         "places_max": 36,
-        "data_points": 140,
+        "data_points": 138,
         "by_hour": {
           "14": 11.1,
           "15": 33.9,
-          "18": 14.8,
-          "19": 24.3,
+          "18": 11.5,
+          "19": 23.9,
           "20": 38.5
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 11.4,
+        "avg_occupancy_pct": 12.3,
         "places_taken": 0,
         "places_max": 30,
         "data_points": 122,
         "by_hour": {
-          "10": 0.0,
+          "10": 30.0,
           "11": 65.0,
-          "13": 0.0,
+          "13": 3.1,
           "14": 0.0,
           "17": 10.5,
           "18": 16.5,
@@ -3358,7 +3357,7 @@
     }
   },
   "Schwimmen": {
-    "avg_occupancy_pct": 21.2,
+    "avg_occupancy_pct": 21.0,
     "facility_count": 6,
     "facilities": {
       "Bad Bläsi": {
@@ -3375,26 +3374,26 @@
         "avg_occupancy_pct": 23.3,
         "places_taken": 0,
         "places_max": 16,
-        "data_points": 453,
+        "data_points": 451,
         "by_hour": {
           "4": 5.4,
-          "5": 35.2,
+          "5": 36.1,
           "10": 13.8,
           "11": 44.4,
           "17": 10.9,
-          "18": 21.8,
-          "19": 23.2,
-          "20": 37.1
+          "18": 20.8,
+          "19": 22.6,
+          "20": 38.6
         }
       },
       "Bad City": {
-        "avg_occupancy_pct": 17.5,
+        "avg_occupancy_pct": 17.1,
         "places_taken": 0,
         "places_max": 14,
-        "data_points": 299,
+        "data_points": 297,
         "by_hour": {
-          "4": 6.3,
-          "5": 20.5,
+          "4": 5.7,
+          "5": 19.9,
           "6": 36.2
         }
       },
@@ -3482,18 +3481,18 @@
     }
   },
   "Seniorenuni Sport": {
-    "avg_occupancy_pct": 56.6,
+    "avg_occupancy_pct": 57.0,
     "facility_count": 1,
     "facilities": {
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 56.6,
+        "avg_occupancy_pct": 57.0,
         "places_taken": 0,
         "places_max": 2,
-        "data_points": 87,
+        "data_points": 83,
         "by_hour": {
-          "7": 66.7,
-          "8": 55.8,
-          "9": 68.2,
+          "7": 100.0,
+          "8": 57.6,
+          "9": 66.9,
           "10": 56.3,
           "14": 36.4,
           "15": 41.2
@@ -3502,16 +3501,16 @@
     }
   },
   "Shotokan Karate": {
-    "avg_occupancy_pct": 12.7,
+    "avg_occupancy_pct": 12.5,
     "facility_count": 2,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 12.5,
+        "avg_occupancy_pct": 12.3,
         "places_taken": 6,
         "places_max": 20,
-        "data_points": 126,
+        "data_points": 125,
         "by_hour": {
-          "16": 8.1,
+          "16": 5.0,
           "17": 8.5,
           "18": 20.5
         }
@@ -3529,19 +3528,19 @@
     }
   },
   "Ski / Snowboard": {
-    "avg_occupancy_pct": 66.7,
+    "avg_occupancy_pct": 67.4,
     "facility_count": 1,
     "facilities": {
       "Unknown": {
-        "avg_occupancy_pct": 66.7,
+        "avg_occupancy_pct": 67.4,
         "places_taken": 4,
         "places_max": 14,
         "data_points": 33,
         "by_hour": {
           "5": 100.0,
           "7": 20.5,
-          "8": 63.0,
-          "18": 91.4
+          "8": 63.7,
+          "18": 92.2
         }
       }
     }
@@ -3580,16 +3579,16 @@
     }
   },
   "Slacklinen": {
-    "avg_occupancy_pct": 9.9,
+    "avg_occupancy_pct": 10.0,
     "facility_count": 3,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 3.8,
+        "avg_occupancy_pct": 3.9,
         "places_taken": 0,
         "places_max": 12,
-        "data_points": 35,
+        "data_points": 34,
         "by_hour": {
-          "17": 1.2,
+          "17": 1.3,
           "18": 5.6
         }
       },
@@ -3616,7 +3615,7 @@
     }
   },
   "Specials": {
-    "avg_occupancy_pct": 30.3,
+    "avg_occupancy_pct": 30.5,
     "facility_count": 7,
     "facilities": {
       "Bad Oerlikon": {
@@ -3641,18 +3640,18 @@
         "avg_occupancy_pct": 26.7,
         "places_taken": 4,
         "places_max": 15,
-        "data_points": 2,
+        "data_points": 1,
         "by_hour": {
           "18": 26.7
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 51.4,
-        "places_taken": 5,
+        "avg_occupancy_pct": 52.4,
+        "places_taken": 6,
         "places_max": 35,
         "data_points": 3,
         "by_hour": {
-          "12": 14.3,
+          "12": 17.1,
           "17": 70.0
         }
       },
@@ -3717,17 +3716,17 @@
         "avg_occupancy_pct": 13.0,
         "places_taken": 1,
         "places_max": 6,
-        "data_points": 1116,
+        "data_points": 1107,
         "by_hour": {
-          "9": 29.2,
-          "10": 9.3,
+          "9": 29.0,
+          "10": 9.5,
           "11": 7.5,
-          "12": 6.2,
-          "14": 10.7,
+          "12": 6.5,
+          "14": 11.1,
           "15": 12.4,
-          "16": 15.2,
-          "17": 21.2,
-          "18": 20.1,
+          "16": 14.9,
+          "17": 21.4,
+          "18": 19.8,
           "19": 8.5
         }
       }
@@ -3786,20 +3785,20 @@
     }
   },
   "Stretch & Relax": {
-    "avg_occupancy_pct": 17.9,
+    "avg_occupancy_pct": 17.8,
     "facility_count": 3,
     "facilities": {
       "CAB Move": {
-        "avg_occupancy_pct": 18.4,
+        "avg_occupancy_pct": 18.3,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 73,
+        "data_points": 72,
         "by_hour": {
           "6": 11.7,
           "7": 6.7,
           "9": 32.2,
           "10": 19.8,
-          "14": 17.5,
+          "14": 15.6,
           "15": 14.9,
           "16": 62.2,
           "17": 21.8
@@ -3830,14 +3829,14 @@
     }
   },
   "Surfskaten": {
-    "avg_occupancy_pct": 75.0,
+    "avg_occupancy_pct": 71.4,
     "facility_count": 1,
     "facilities": {
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 75.0,
+        "avg_occupancy_pct": 71.4,
         "places_taken": 8,
         "places_max": 8,
-        "data_points": 8,
+        "data_points": 7,
         "by_hour": {
           "15": 60.0,
           "16": 100.0
@@ -3872,14 +3871,14 @@
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 23.6,
+        "avg_occupancy_pct": 23.5,
         "places_taken": 0,
         "places_max": 55,
-        "data_points": 115,
+        "data_points": 113,
         "by_hour": {
-          "10": 24.0,
+          "10": 23.3,
           "11": 16.3,
-          "15": 39.1,
+          "15": 39.5,
           "16": 22.8
         }
       },
@@ -3887,69 +3886,69 @@
         "avg_occupancy_pct": 8.9,
         "places_taken": 0,
         "places_max": 55,
-        "data_points": 86,
+        "data_points": 85,
         "by_hour": {
           "10": 17.3,
           "11": 8.5,
-          "15": 12.0,
+          "15": 12.3,
           "16": 5.4,
           "17": 23.6,
           "18": 11.9
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 18.3,
+        "avg_occupancy_pct": 18.6,
         "places_taken": 0,
         "places_max": 25,
-        "data_points": 36,
+        "data_points": 35,
         "by_hour": {
-          "7": 9.0,
+          "7": 9.3,
           "8": 7.1,
           "16": 66.7,
           "17": 21.6
         }
       },
       "Toni-Areal": {
-        "avg_occupancy_pct": 8.1,
+        "avg_occupancy_pct": 7.8,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 35,
+        "data_points": 34,
         "by_hour": {
-          "16": 12.4,
+          "16": 11.7,
           "17": 7.0
         }
       }
     }
   },
   "TRX Suspension Training": {
-    "avg_occupancy_pct": 38.2,
+    "avg_occupancy_pct": 37.8,
     "facility_count": 4,
     "facilities": {
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 55.1,
+        "avg_occupancy_pct": 54.5,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 74,
+        "data_points": 73,
         "by_hour": {
-          "16": 83.2,
+          "16": 81.9,
           "17": 48.6
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 32.3,
+        "avg_occupancy_pct": 32.1,
         "places_taken": 0,
         "places_max": 19,
-        "data_points": 99,
+        "data_points": 98,
         "by_hour": {
           "8": 70.5,
           "9": 34.8,
           "15": 17.9,
-          "16": 22.7,
+          "16": 21.3,
           "17": 16.4
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 32.8,
+        "avg_occupancy_pct": 32.7,
         "places_taken": 0,
         "places_max": 25,
         "data_points": 57,
@@ -3957,21 +3956,21 @@
           "8": 98.0,
           "9": 46.9,
           "10": 12.0,
-          "11": 75.0,
+          "11": 74.0,
           "12": 6.9
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 35.1,
+        "avg_occupancy_pct": 34.6,
         "places_taken": 17,
         "places_max": 24,
-        "data_points": 116,
+        "data_points": 115,
         "by_hour": {
           "7": 40.6,
           "8": 28.9,
           "10": 75.0,
           "11": 27.3,
-          "14": 54.2,
+          "14": 41.7,
           "15": 14.0,
           "16": 26.3,
           "17": 53.0,
@@ -4020,16 +4019,16 @@
     }
   },
   "Tai Chi & Qi Gong": {
-    "avg_occupancy_pct": 21.0,
+    "avg_occupancy_pct": 20.6,
     "facility_count": 1,
     "facilities": {
       "CAB Move": {
-        "avg_occupancy_pct": 21.0,
+        "avg_occupancy_pct": 20.6,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 36,
+        "data_points": 35,
         "by_hour": {
-          "5": 30.0,
+          "5": 28.3,
           "6": 13.9,
           "17": 51.7,
           "18": 19.0
@@ -4038,16 +4037,16 @@
     }
   },
   "Tango": {
-    "avg_occupancy_pct": 9.8,
+    "avg_occupancy_pct": 9.4,
     "facility_count": 3,
     "facilities": {
       "Sport Center Gloriarank": {
-        "avg_occupancy_pct": 11.8,
+        "avg_occupancy_pct": 11.1,
         "places_taken": 0,
         "places_max": 36,
-        "data_points": 139,
+        "data_points": 138,
         "by_hour": {
-          "18": 8.5,
+          "18": 7.4,
           "19": 16.0
         }
       },
@@ -4075,18 +4074,18 @@
     }
   },
   "Tauchen": {
-    "avg_occupancy_pct": 49.6,
+    "avg_occupancy_pct": 52.9,
     "facility_count": 1,
     "facilities": {
       "Bad Bungertwies": {
-        "avg_occupancy_pct": 49.6,
+        "avg_occupancy_pct": 52.9,
         "places_taken": 0,
         "places_max": 4,
         "data_points": 15,
         "by_hour": {
           "17": 96.9,
           "18": 37.5,
-          "19": 46.4
+          "19": 53.6
         }
       }
     }
@@ -4107,11 +4106,11 @@
     }
   },
   "Tennis": {
-    "avg_occupancy_pct": 52.9,
+    "avg_occupancy_pct": 53.3,
     "facility_count": 4,
     "facilities": {
       "Sport Center Fluntern": {
-        "avg_occupancy_pct": 31.1,
+        "avg_occupancy_pct": 31.4,
         "places_taken": 0,
         "places_max": 4,
         "data_points": 94,
@@ -4121,16 +4120,16 @@
           "9": 14.3,
           "10": 14.3,
           "16": 100.0,
-          "17": 48.1,
+          "17": 49.0,
           "18": 37.5,
           "19": 8.8
         }
       },
       "Sportcenter Schumacher": {
-        "avg_occupancy_pct": 57.9,
+        "avg_occupancy_pct": 58.3,
         "places_taken": 1,
         "places_max": 4,
-        "data_points": 310,
+        "data_points": 309,
         "by_hour": {
           "5": 83.3,
           "6": 63.7,
@@ -4138,11 +4137,11 @@
           "8": 70.6,
           "9": 45.2,
           "10": 24.1,
-          "11": 55.1,
+          "11": 55.8,
           "12": 54.7,
           "13": 58.3,
           "14": 100.0,
-          "15": 61.1,
+          "15": 63.9,
           "16": 35.7,
           "17": 100.0,
           "18": 100.0,
@@ -4161,14 +4160,14 @@
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 35.0,
+        "avg_occupancy_pct": 36.7,
         "places_taken": 0,
         "places_max": 4,
         "data_points": 15,
         "by_hour": {
           "6": 100.0,
           "7": 50.0,
-          "8": 33.3,
+          "8": 41.7,
           "11": 25.0,
           "12": 25.0,
           "13": 0.0
@@ -4177,7 +4176,7 @@
     }
   },
   "Testangebot": {
-    "avg_occupancy_pct": 21.1,
+    "avg_occupancy_pct": 20.1,
     "facility_count": 3,
     "facilities": {
       "Sport Center Irchel": {
@@ -4191,22 +4190,22 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 14.0,
+        "avg_occupancy_pct": 13.7,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 228,
+        "data_points": 226,
         "by_hour": {
           "6": 5.6,
-          "7": 17.7,
+          "7": 16.8,
           "8": 18.2,
           "9": 18.8
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 79.2,
+        "avg_occupancy_pct": 80.0,
         "places_taken": 0,
         "places_max": 1,
-        "data_points": 24,
+        "data_points": 20,
         "by_hour": {
           "10": 75.0,
           "11": 81.2
@@ -4246,7 +4245,7 @@
     }
   },
   "Tone&Stretch": {
-    "avg_occupancy_pct": 26.4,
+    "avg_occupancy_pct": 26.1,
     "facility_count": 3,
     "facilities": {
       "CAB Move": {
@@ -4270,19 +4269,19 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 15.9,
+        "avg_occupancy_pct": 14.6,
         "places_taken": 15,
         "places_max": 60,
-        "data_points": 19,
+        "data_points": 18,
         "by_hour": {
-          "15": 31.9,
+          "15": 29.2,
           "16": 11.7
         }
       }
     }
   },
   "Triathlon": {
-    "avg_occupancy_pct": 2.4,
+    "avg_occupancy_pct": 2.5,
     "facility_count": 2,
     "facilities": {
       "Sport Center Irchel": {
@@ -4297,7 +4296,7 @@
         }
       },
       "Unknown": {
-        "avg_occupancy_pct": 12.6,
+        "avg_occupancy_pct": 13.0,
         "places_taken": 0,
         "places_max": 100,
         "data_points": 5,
@@ -4305,7 +4304,7 @@
           "8": 12.5,
           "9": 0.0,
           "16": 6.2,
-          "18": 37.8
+          "18": 40.0
         }
       }
     }
@@ -4341,7 +4340,7 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 31.9,
+        "avg_occupancy_pct": 31.8,
         "places_taken": 0,
         "places_max": 16,
         "data_points": 148,
@@ -4350,7 +4349,7 @@
           "8": 29.7,
           "9": 20.7,
           "10": 42.3,
-          "12": 30.8,
+          "12": 30.3,
           "13": 27.1,
           "14": 23.5,
           "17": 27.3,
@@ -4387,46 +4386,46 @@
     }
   },
   "Unihockey": {
-    "avg_occupancy_pct": 39.8,
+    "avg_occupancy_pct": 39.1,
     "facility_count": 2,
     "facilities": {
       "PH Zürich": {
-        "avg_occupancy_pct": 41.8,
+        "avg_occupancy_pct": 39.9,
         "places_taken": 0,
         "places_max": 32,
-        "data_points": 19,
+        "data_points": 18,
         "by_hour": {
-          "16": 68.8,
+          "16": 66.7,
           "17": 34.6
         }
       },
       "Sport Center Irchel": {
-        "avg_occupancy_pct": 39.4,
+        "avg_occupancy_pct": 38.9,
         "places_taken": 0,
         "places_max": 36,
-        "data_points": 93,
+        "data_points": 91,
         "by_hour": {
-          "16": 54.5,
+          "16": 54.9,
           "17": 28.1,
-          "18": 91.8,
+          "18": 96.0,
           "19": 52.3
         }
       }
     }
   },
   "Volleyball": {
-    "avg_occupancy_pct": 57.1,
+    "avg_occupancy_pct": 56.7,
     "facility_count": 8,
     "facilities": {
       "PH Zürich": {
-        "avg_occupancy_pct": 63.8,
+        "avg_occupancy_pct": 62.8,
         "places_taken": 0,
         "places_max": 18,
-        "data_points": 97,
+        "data_points": 94,
         "by_hour": {
           "16": 100.0,
           "17": 100.0,
-          "18": 99.4,
+          "18": 100.0,
           "19": 53.3
         }
       },
@@ -4449,14 +4448,14 @@
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 57.6,
+        "avg_occupancy_pct": 57.2,
         "places_taken": 0,
         "places_max": 18,
-        "data_points": 174,
+        "data_points": 172,
         "by_hour": {
           "7": 59.4,
           "8": 47.1,
-          "10": 93.8,
+          "10": 93.5,
           "11": 58.3,
           "12": 50.4,
           "13": 100.0,
@@ -4481,14 +4480,14 @@
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 48.3,
+        "avg_occupancy_pct": 48.2,
         "places_taken": 0,
         "places_max": 16,
-        "data_points": 315,
+        "data_points": 314,
         "by_hour": {
           "11": 59.4,
           "12": 39.3,
-          "13": 27.2,
+          "13": 25.3,
           "14": 61.9,
           "15": 49.8,
           "17": 100.0,
@@ -4498,12 +4497,12 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 56.3,
+        "avg_occupancy_pct": 55.6,
         "places_taken": 0,
         "places_max": 18,
-        "data_points": 38,
+        "data_points": 37,
         "by_hour": {
-          "10": 78.6,
+          "10": 77.8,
           "11": 51.3
         }
       },
@@ -4519,10 +4518,10 @@
         }
       },
       "Wädenswil Turnhalle Eidmatt": {
-        "avg_occupancy_pct": 59.9,
+        "avg_occupancy_pct": 57.6,
         "places_taken": 0,
         "places_max": 16,
-        "data_points": 19,
+        "data_points": 18,
         "by_hour": {
           "16": 100.0,
           "17": 49.2
@@ -4531,35 +4530,35 @@
     }
   },
   "Wandern": {
-    "avg_occupancy_pct": 57.2,
+    "avg_occupancy_pct": 56.1,
     "facility_count": 1,
     "facilities": {
       "Unknown": {
-        "avg_occupancy_pct": 57.2,
+        "avg_occupancy_pct": 56.1,
         "places_taken": 0,
         "places_max": 17,
-        "data_points": 25,
+        "data_points": 24,
         "by_hour": {
           "6": 100.0,
-          "7": 56.0,
+          "7": 54.8,
           "8": 42.9,
           "9": 100.0,
-          "16": 83.3
+          "16": 86.8
         }
       }
     }
   },
   "Windsurfen": {
-    "avg_occupancy_pct": 64.6,
+    "avg_occupancy_pct": 60.0,
     "facility_count": 2,
     "facilities": {
       "Badi Wollishofen": {
-        "avg_occupancy_pct": 62.5,
+        "avg_occupancy_pct": 50.0,
         "places_taken": 1,
         "places_max": 8,
-        "data_points": 3,
+        "data_points": 2,
         "by_hour": {
-          "15": 62.5
+          "15": 50.0
         }
       },
       "Unknown": {
@@ -4575,17 +4574,17 @@
     }
   },
   "Wingsurfen": {
-    "avg_occupancy_pct": 91.7,
+    "avg_occupancy_pct": 100.0,
     "facility_count": 2,
     "facilities": {
       "Badi Wollishofen": {
-        "avg_occupancy_pct": 90.0,
+        "avg_occupancy_pct": 100.0,
         "places_taken": 6,
         "places_max": 6,
-        "data_points": 5,
+        "data_points": 4,
         "by_hour": {
           "11": 100.0,
-          "15": 83.3
+          "15": 100.0
         }
       },
       "Unknown": {
@@ -4600,28 +4599,28 @@
     }
   },
   "Yoga": {
-    "avg_occupancy_pct": 26.5,
+    "avg_occupancy_pct": 26.4,
     "facility_count": 11,
     "facilities": {
       "CAB Move": {
-        "avg_occupancy_pct": 23.7,
-        "places_taken": 6,
+        "avg_occupancy_pct": 23.5,
+        "places_taken": 7,
         "places_max": 14,
-        "data_points": 511,
+        "data_points": 506,
         "by_hour": {
           "5": 16.2,
           "6": 16.5,
-          "7": 20.5,
-          "8": 21.7,
+          "7": 20.4,
+          "8": 21.5,
           "9": 18.6,
-          "10": 14.6,
+          "10": 14.1,
           "11": 23.0,
           "12": 18.2,
           "13": 29.7,
           "14": 19.4,
           "15": 40.8,
           "16": 59.3,
-          "17": 38.2,
+          "17": 37.3,
           "18": 27.6,
           "19": 7.4
         }
@@ -4637,12 +4636,12 @@
         }
       },
       "PH Zürich": {
-        "avg_occupancy_pct": 49.7,
+        "avg_occupancy_pct": 49.1,
         "places_taken": 0,
         "places_max": 20,
-        "data_points": 66,
+        "data_points": 65,
         "by_hour": {
-          "10": 96.2,
+          "10": 98.3,
           "11": 70.5,
           "17": 72.9,
           "18": 46.6,
@@ -4661,16 +4660,16 @@
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 26.8,
+        "avg_occupancy_pct": 26.9,
         "places_taken": 0,
         "places_max": 32,
-        "data_points": 152,
+        "data_points": 151,
         "by_hour": {
-          "9": 6.2,
+          "9": 8.3,
           "10": 13.3,
-          "11": 27.6,
+          "11": 26.3,
           "12": 24.5,
-          "14": 12.5,
+          "14": 34.4,
           "15": 46.4,
           "16": 29.0,
           "17": 21.5
@@ -4680,14 +4679,14 @@
         "avg_occupancy_pct": 13.2,
         "places_taken": 0,
         "places_max": 55,
-        "data_points": 223,
+        "data_points": 222,
         "by_hour": {
           "5": 36.2,
           "6": 21.6,
           "7": 10.5,
           "8": 11.1,
           "9": 9.1,
-          "10": 11.5,
+          "10": 11.4,
           "11": 13.9,
           "12": 18.8,
           "13": 11.7,
@@ -4707,28 +4706,28 @@
         }
       },
       "Sport Center Winterthur": {
-        "avg_occupancy_pct": 39.2,
+        "avg_occupancy_pct": 38.8,
         "places_taken": 9,
         "places_max": 25,
-        "data_points": 111,
+        "data_points": 109,
         "by_hour": {
           "9": 62.7,
-          "10": 44.7,
+          "10": 44.5,
           "11": 22.1,
-          "16": 89.1,
+          "16": 90.7,
           "17": 45.5
         }
       },
       "Toni-Areal": {
-        "avg_occupancy_pct": 32.8,
+        "avg_occupancy_pct": 32.5,
         "places_taken": 0,
         "places_max": 30,
-        "data_points": 87,
+        "data_points": 86,
         "by_hour": {
           "9": 56.7,
           "10": 50.6,
           "11": 35.0,
-          "17": 37.0,
+          "17": 35.3,
           "18": 21.8
         }
       },
@@ -4755,7 +4754,7 @@
     }
   },
   "Zumba": {
-    "avg_occupancy_pct": 24.6,
+    "avg_occupancy_pct": 24.3,
     "facility_count": 8,
     "facilities": {
       "CAB Move": {
@@ -4799,26 +4798,26 @@
         }
       },
       "Sport Center Hönggerberg": {
-        "avg_occupancy_pct": 31.4,
+        "avg_occupancy_pct": 31.3,
         "places_taken": 0,
         "places_max": 35,
-        "data_points": 40,
+        "data_points": 39,
         "by_hour": {
-          "10": 50.7,
+          "10": 55.2,
           "11": 14.5,
           "18": 67.6,
           "19": 37.9
         }
       },
       "Sport Center Polyterrasse": {
-        "avg_occupancy_pct": 23.5,
+        "avg_occupancy_pct": 22.3,
         "places_taken": 0,
         "places_max": 60,
-        "data_points": 62,
+        "data_points": 61,
         "by_hour": {
           "12": 4.7,
           "13": 14.8,
-          "16": 98.8,
+          "16": 99.2,
           "17": 44.3
         }
       },
